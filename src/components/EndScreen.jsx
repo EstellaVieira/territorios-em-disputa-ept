@@ -1,0 +1,172 @@
+import React from 'react';
+import { styles } from '../styles/gameStyles';
+
+export function EndScreen({ vencedor, jogadores, onReiniciar }) {
+  // Ordena o ranking do maior avanço para o menor
+  const ranking = [...jogadores].sort((a, b) => b.posicao - a.posicao);
+
+  return (
+    <div style={{ ...styles.card, textAlign: 'left' }}>
+      {/* Banner de Destaque do Vencedor */}
+      <div
+        style={{
+          backgroundColor: '#f0fdf4',
+          border: '1px solid #bbf7d0',
+          borderRadius: '10px',
+          padding: '20px',
+          textAlign: 'center',
+          marginBottom: '24px',
+        }}
+      >
+        <span
+          style={{
+            backgroundColor: '#16a34a',
+            color: '#fff',
+            padding: '4px 12px',
+            borderRadius: '20px',
+            fontSize: '0.8rem',
+            fontWeight: 'bold',
+            textTransform: 'uppercase',
+          }}
+        >
+          🏁 Partida Encerrada
+        </span>
+        <h2
+          style={{ color: '#14532d', margin: '12px 0 4px', fontSize: '1.6rem' }}
+        >
+          Vencedor: {vencedor.nome}
+        </h2>
+        <p style={{ margin: 0, color: '#334155' }}>
+          Território final:{' '}
+          <strong
+            style={{
+              color: vencedor.territorio === 'nobre' ? '#1e40af' : '#991b1b',
+            }}
+          >
+            {vencedor.territorio === 'nobre' ? 'Área Nobre' : 'Área Periférica'}
+          </strong>
+        </p>
+      </div>
+
+      {/* Relatório em Grade de Cartões */}
+      <h3
+        style={{ color: '#0f172a', marginBottom: '12px', fontSize: '1.15rem' }}
+      >
+        📊 Relatório de Desigualdade na Partida
+      </h3>
+
+      <div
+        style={{
+          display: 'grid',
+          gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))',
+          gap: '12px',
+          marginBottom: '24px',
+        }}
+      >
+        {ranking.map((j, index) => {
+          const isNobre = j.territorio === 'nobre';
+          return (
+            <div
+              key={j.id}
+              style={{
+                backgroundColor: '#f8fafc',
+                border: '1px solid #e2e8f0',
+                borderLeft: `5px solid ${isNobre ? '#2563eb' : '#dc2626'}`,
+                borderRadius: '8px',
+                padding: '12px 14px',
+                display: 'flex',
+                flexDirection: 'column',
+                gap: '6px',
+              }}
+            >
+              <div
+                style={{
+                  display: 'flex',
+                  justifyContent: 'space-between',
+                  alignItems: 'center',
+                }}
+              >
+                <strong style={{ color: '#0f172a', fontSize: '1rem' }}>
+                  {index + 1}º {j.nome}
+                </strong>
+                <span
+                  style={{
+                    backgroundColor: isNobre ? '#dbeafe' : '#fee2e2',
+                    color: isNobre ? '#1e40af' : '#991b1b',
+                    padding: '2px 8px',
+                    borderRadius: '12px',
+                    fontSize: '0.75rem',
+                    fontWeight: 'bold',
+                  }}
+                >
+                  {isNobre ? 'Área Nobre' : 'Área Periférica'}
+                </span>
+              </div>
+
+              <div
+                style={{
+                  display: 'flex',
+                  justifyContent: 'space-between',
+                  fontSize: '0.88rem',
+                  color: '#475569',
+                }}
+              >
+                <span>
+                  Avanço: <strong>Casa {j.posicao}</strong>
+                </span>
+                <span>
+                  Bloqueios:{' '}
+                  <strong style={{ color: '#dc2626' }}>
+                    {j.cartasNegativas}
+                  </strong>
+                </span>
+              </div>
+            </div>
+          );
+        })}
+      </div>
+
+      {/* Caixa de Debriefing Alinhada à Esquerda */}
+      <div style={{ ...styles.debriefingBox, textAlign: 'left' }}>
+        <h4
+          style={{
+            marginTop: 0,
+            marginBottom: '10px',
+            color: '#14532d',
+            fontSize: '1.05rem',
+          }}
+        >
+          💡 Perguntas para Debate em Sala (Guia do Professor EPT):
+        </h4>
+        <ol
+          style={{
+            margin: 0,
+            paddingLeft: '20px',
+            lineHeight: '1.6',
+            color: '#1e293b',
+          }}
+        >
+          <li style={{ marginBottom: '8px' }}>
+            Quais grupos tiveram mais facilidade para chegar ao final e por quê?
+          </li>
+          <li style={{ marginBottom: '8px' }}>
+            Como a atuação de futuros técnicos (Edificações, Meio Ambiente,
+            Saneamento, Informática) pode reduzir ou agravar as barreiras
+            enfrentadas pela Área Periférica?
+          </li>
+          <li>
+            Qual foi o papel das Cartas Coringas (políticas públicas) na mudança
+            de trajetória dos participantes?
+          </li>
+        </ol>
+      </div>
+
+      {/* Botão Centralizado */}
+      <div style={{ textAlign: 'center', marginTop: '20px' }}>
+        <button onClick={onReiniciar} style={styles.btnPrimary}>
+          Jogar Novamente
+        </button>
+      </div>
+    </div>
+  );
+}
