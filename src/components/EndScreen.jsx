@@ -1,7 +1,7 @@
 import React from 'react';
-import { styles } from '../styles/gameStyles';
+import { styles as defaultStyles } from '../styles/gameStyles';
 
-export function EndScreen({ vencedor, jogadores, onReiniciar }) {
+export function EndScreen({ styles = defaultStyles, vencedor, jogadores, onReiniciar }) {
   // Ordena o ranking do maior avanço para o menor
   const ranking = [...jogadores].sort((a, b) => b.posicao - a.posicao);
 

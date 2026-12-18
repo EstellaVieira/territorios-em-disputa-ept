@@ -1,9 +1,15 @@
 import React from 'react';
-import { styles } from '../styles/gameStyles';
+import { styles as defaultStyles } from '../styles/gameStyles';
 
-export function SetupScreen({ nomesInput, onNomeChange, onIniciarJogo }) {
+export function SetupScreen({ styles = defaultStyles, nomesInput, onNomeChange, onIniciarJogo }) {
   return (
     <div style={{ ...styles.card, textAlign: 'left' }}>
+      <header style={styles.header}>
+        <h2 style={styles.title}>
+          Transposição Digital de Jogo Educativo sobre Racismo Ambiental para a EPT
+        </h2>
+      </header>
+
       {/* Banner Superior (Mesmo estilo da Tela Final) */}
       <div
         style={{

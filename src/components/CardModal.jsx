@@ -1,7 +1,8 @@
 import React from 'react';
-import { styles } from '../styles/gameStyles';
+import { styles as defaultStyles } from '../styles/gameStyles';
 
 export function CardModal({
+  styles = defaultStyles,
   cartaAtiva,
   mostrarDadoReal,
   onToggleDadoReal,

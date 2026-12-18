@@ -1,6 +1,6 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import cartasData from './data/cartas.json';
-import { styles } from './styles/gameStyles';
+import { getStyles } from './styles/gameStyles';
 import { SetupScreen } from './components/SetupScreen';
 import { BoardScreen } from './components/BoardScreen';
 import { CardModal } from './components/CardModal';
@@ -9,6 +9,21 @@ import { EndScreen } from './components/EndScreen';
 const TOTAL_CASAS = 12;
 
 export default function App() {
+  // Estado do tema (lembra a escolha do usuário no navegador)
+  const [darkMode, setDarkMode] = useState(() => {
+    return localStorage.getItem('darkMode') === 'true';
+  });
+
+  const styles = getStyles(darkMode);
+
+  // Atualiza a cor de fundo da página inteira ao trocar o tema
+  useEffect(() => {
+    localStorage.setItem('darkMode', darkMode);
+    document.body.style.backgroundColor = darkMode ? '#0f172a' : '#f8fafc';
+    document.body.style.transition = 'background-color 0.3s ease';
+    document.body.style.margin = '0';
+  }, [darkMode]);
+
   const [fase, setFase] = useState('SETUP');
   const [nomesInput, setNomesInput] = useState([
     'Equipe 1',
@@ -151,18 +166,26 @@ export default function App() {
 
   return (
     <div style={styles.container}>
-      <header style={styles.header}>
-        <h1 style={styles.title}>
-          Territórios em Disputa: Racismo Ambiental na EPT
-        </h1>
-        <p style={styles.subtitle}>
-          Transposição Digital de Jogo Educativo sobre Racismo Ambiental para a
-          EPT
-        </p>
-      </header>
+      {/* Botão de alternar Modo Claro / Escuro */}
+      <div
+        style={{
+          display: 'flex',
+          justifyContent: 'flex-end',
+          marginBottom: '12px',
+        }}
+      >
+        <button
+          type="button"
+          onClick={() => setDarkMode(!darkMode)}
+          style={styles.btnSecondary}
+        >
+          {darkMode ? '☀️ Modo Claro' : '🌙 Modo Escuro'}
+        </button>
+      </div>
 
       {fase === 'SETUP' && (
         <SetupScreen
+          styles={styles}
           nomesInput={nomesInput}
           onNomeChange={handleNomeChange}
           onIniciarJogo={iniciarJogo}
@@ -171,6 +194,7 @@ export default function App() {
 
       {fase === 'JOGANDO' && (
         <BoardScreen
+          styles={styles}
           jogadores={jogadores}
           turnoAtual={turnoAtual}
           cartaAtiva={cartaAtiva}
@@ -182,6 +206,7 @@ export default function App() {
       )}
 
       <CardModal
+        styles={styles}
         cartaAtiva={cartaAtiva}
         mostrarDadoReal={mostrarDadoReal}
         onToggleDadoReal={() => setMostrarDadoReal(!mostrarDadoReal)}
@@ -190,6 +215,7 @@ export default function App() {
 
       {fase === 'FIM' && vencedor && (
         <EndScreen
+          styles={styles}
           vencedor={vencedor}
           jogadores={jogadores}
           onReiniciar={() => setFase('SETUP')}
