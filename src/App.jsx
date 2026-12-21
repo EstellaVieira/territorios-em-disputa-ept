@@ -254,15 +254,17 @@ export default function App() {
         style={{
           display: 'flex',
           flexWrap: 'wrap',
-          justifyContent: 'flex-end',
-          gap: '8px',
-          marginBottom: '12px',
+          justifyContent: 'center',
+          alignItems: 'center',
+          gap: '6px',
+          width: '100%',
+          marginBottom: '14px',
         }}
       >
         <button
           type="button"
           onClick={() => setEscalaFonte((f) => Math.max(85, f - 10))}
-          style={styles.btnSecondary}
+          style={{ ...styles.btnSecondary, fontSize: '13px', padding: '6px 10px' }}
           title="Diminuir tamanho do texto"
           aria-label="Diminuir fonte"
         >
@@ -271,7 +273,7 @@ export default function App() {
         <button
           type="button"
           onClick={() => setEscalaFonte(100)}
-          style={styles.btnSecondary}
+          style={{ ...styles.btnSecondary, fontSize: '13px', padding: '6px 10px' }}
           title="Tamanho padrão do texto"
           aria-label="Resetar fonte"
         >
@@ -280,7 +282,7 @@ export default function App() {
         <button
           type="button"
           onClick={() => setEscalaFonte((f) => Math.min(130, f + 10))}
-          style={styles.btnSecondary}
+          style={{ ...styles.btnSecondary, fontSize: '13px', padding: '6px 10px' }}
           title="Aumentar tamanho do texto"
           aria-label="Aumentar fonte"
         >
@@ -290,7 +292,7 @@ export default function App() {
         <button
           type="button"
           onClick={() => setModoTema(modoTema === 'escuro' ? 'claro' : 'escuro')}
-          style={styles.btnSecondary}
+          style={{ ...styles.btnSecondary, fontSize: '13px', padding: '6px 10px' }}
         >
           {modoTema === 'escuro' ? '☀️ Claro' : '🌙 Escuro'}
         </button>
@@ -300,7 +302,7 @@ export default function App() {
           onClick={() =>
             setModoTema(modoTema === 'altoContraste' ? 'claro' : 'altoContraste')
           }
-          style={styles.btnSecondary}
+          style={{ ...styles.btnSecondary, fontSize: '13px', padding: '6px 10px' }}
           aria-pressed={modoTema === 'altoContraste'}
         >
           ◑ Alto Contraste
@@ -309,7 +311,7 @@ export default function App() {
         <button
           type="button"
           onClick={alternarVLibras}
-          style={styles.btnSecondary}
+          style={{ ...styles.btnSecondary, fontSize: '13px', padding: '6px 10px' }}
           title="Abrir ou fechar tradutor em Libras"
         >
           🤟 Libras
@@ -330,6 +332,7 @@ export default function App() {
         <BoardScreen
           styles={styles}
           darkMode={darkMode}
+          modoTema={modoTema}
           jogadores={jogadores}
           turnoAtual={turnoAtual}
           cartaAtiva={cartaAtiva}

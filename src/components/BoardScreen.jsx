@@ -32,6 +32,7 @@ const COORDENADAS_TRILHA = {
 export function BoardScreen({
   styles = defaultStyles,
   darkMode = false,
+  modoTema = 'claro',
   jogadores,
   turnoAtual,
   cartaAtiva,
@@ -40,6 +41,7 @@ export function BoardScreen({
   onPuxarCarta,
   onEncerrarPartida,
 }) {
+  const ehAltoContraste = modoTema === 'altoContraste';
   return (
     <div>
       {/* Alerta de Turno Extra ou Jogador Bloqueado */}
@@ -60,8 +62,8 @@ export function BoardScreen({
         </div>
       )}
 
-            {/* Painel de Turno Atual */}
-            <div style={styles.turnBar}>
+      {/* Painel de Turno Atual */}
+      <div style={styles.turnBar}>
         <div
           style={{
             display: 'flex',
@@ -209,25 +211,34 @@ export function BoardScreen({
           .map((jogador, posicaoRanking) => {
             const idx = jogador.indiceOriginal;
             const ehVezDele = idx === turnoAtual;
-            const bordaNormal = `1px solid ${darkMode ? '#334155' : '#e2e8f0'}`;
-            const bordaAtiva = '2px solid #16a34a';
+
+            const bordaNormal = ehAltoContraste
+              ? '1px solid #facc15'
+              : `1px solid ${darkMode ? '#334155' : '#e2e8f0'}`;
+            const bordaAtiva = ehAltoContraste
+              ? '3px solid #facc15'
+              : '2px solid #16a34a';
+            const fundoCartao = ehAltoContraste
+              ? '#000000'
+              : ehVezDele
+                ? darkMode
+                  ? '#052e16'
+                  : '#f0fdf4'
+                : darkMode
+                  ? '#1e293b'
+                  : '#ffffff';
 
             return (
               <div
                 key={jogador.id}
                 style={{
-                  backgroundColor: ehVezDele
-                    ? darkMode
-                      ? '#052e16'
-                      : '#f0fdf4'
-                    : darkMode
-                      ? '#1e293b'
-                      : '#ffffff',
+                  backgroundColor: fundoCartao,
                   borderTop: ehVezDele ? bordaAtiva : bordaNormal,
                   borderRight: ehVezDele ? bordaAtiva : bordaNormal,
                   borderBottom: ehVezDele ? bordaAtiva : bordaNormal,
-                  borderLeft:
-                    jogador.territorio === 'nobre'
+                  borderLeft: ehAltoContraste
+                    ? '6px solid #facc15'
+                    : jogador.territorio === 'nobre'
                       ? '6px solid #2563eb'
                       : '6px solid #dc2626',
                   borderRadius: '8px',
@@ -239,12 +250,23 @@ export function BoardScreen({
                 }}
               >
                 {/* Lado Esquerdo: Posição no Ranking + Pino + Nome + Território */}
-                <div style={{ display: 'flex', alignItems: 'center', gap: '10px', minWidth: 0 }}>
+                <div
+                  style={{
+                    display: 'flex',
+                    alignItems: 'center',
+                    gap: '10px',
+                    minWidth: 0,
+                  }}
+                >
                   <span
                     style={{
                       fontWeight: 'bold',
                       fontSize: '0.95rem',
-                      color: darkMode ? '#94a3b8' : '#64748b',
+                      color: ehAltoContraste
+                        ? '#facc15'
+                        : darkMode
+                          ? '#94a3b8'
+                          : '#64748b',
                       minWidth: '24px',
                     }}
                   >
@@ -273,6 +295,11 @@ export function BoardScreen({
                     <strong
                       style={{
                         fontSize: '0.95rem',
+                        color: ehAltoContraste
+                          ? ehVezDele
+                            ? '#facc15'
+                            : '#ffffff'
+                          : undefined,
                         display: 'block',
                         whiteSpace: 'nowrap',
                         overflow: 'hidden',
@@ -283,7 +310,11 @@ export function BoardScreen({
                     </strong>
                     <small
                       style={{
-                        color: darkMode ? '#94a3b8' : '#64748b',
+                        color: ehAltoContraste
+                          ? '#facc15'
+                          : darkMode
+                            ? '#94a3b8'
+                            : '#64748b',
                         display: 'block',
                         whiteSpace: 'nowrap',
                       }}
@@ -309,7 +340,13 @@ export function BoardScreen({
                     style={{
                       fontWeight: 'bold',
                       fontSize: '0.85rem',
-                      color: darkMode ? '#e2e8f0' : '#334155',
+                      color: ehAltoContraste
+                        ? ehVezDele
+                          ? '#facc15'
+                          : '#ffffff'
+                        : darkMode
+                          ? '#e2e8f0'
+                          : '#334155',
                       whiteSpace: 'nowrap',
                     }}
                   >
@@ -323,8 +360,16 @@ export function BoardScreen({
                   {jogador.turnosBloqueados > 0 && (
                     <span
                       style={{
-                        backgroundColor: darkMode ? '#450a0a' : '#fee2e2',
-                        color: darkMode ? '#fca5a5' : '#dc2626',
+                        backgroundColor: ehAltoContraste
+                          ? '#facc15'
+                          : darkMode
+                            ? '#450a0a'
+                            : '#fee2e2',
+                        color: ehAltoContraste
+                          ? '#000000'
+                          : darkMode
+                            ? '#fca5a5'
+                            : '#dc2626',
                         padding: '2px 7px',
                         borderRadius: '6px',
                         fontSize: '0.75rem',
