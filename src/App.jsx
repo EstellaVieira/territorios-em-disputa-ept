@@ -20,21 +20,42 @@ export default function App() {
   const darkMode = modoTema === 'escuro' || modoTema === 'altoContraste';
   const styles = getStyles(modoTema, escalaFonte);
 
-    // Carrega o quadrado azul oficial do VLibras sempre fechado no início
-    useEffect(() => {
-      localStorage.removeItem('@vlibras-widget');
-  
-      if (document.getElementById('vlibras-script')) return;
-  
+  // Carrega o VLibras em segundo plano e esconde o botão lateral flutuante
+  useEffect(() => {
+    localStorage.removeItem('@vlibras-widget');
+
+    const esconderBotaoLateral = () => {
+      if (window.VLibrasWidget?.access) {
+        window.VLibrasWidget.access.style.display = 'none';
+      }
+    };
+
+    if (!document.getElementById('vlibras-script')) {
       const dominio = 'https://vlibras.gov.br';
       const caminho = '/app/vlibras-plugin.js';
-  
+
       const script = document.createElement('script');
       script.id = 'vlibras-script';
       script.src = dominio + caminho;
       script.async = true;
+      script.onload = () => setTimeout(esconderBotaoLateral, 100);
       document.body.appendChild(script);
-    }, []);  
+    } else {
+      esconderBotaoLateral();
+    }
+  }, []);
+
+  // Abre o tradutor VLibras exclusivamente pelo botão da barra superior
+  const abrirVLibras = () => {
+    if (window.VLibrasWidget?.open) {
+      window.VLibrasWidget.open();
+    } else if (window.VLibrasWidget?.initBtn) {
+      window.VLibrasWidget.initBtn.click();
+    } else {
+      alert('O módulo VLibras ainda está carregando. Aguarde um instante e tente novamente.');
+    }
+  };
+
 
   // Atualiza a cor de fundo da página inteira e salva as preferências
   useEffect(() => {
@@ -306,6 +327,15 @@ export default function App() {
           aria-pressed={modoTema === 'altoContraste'}
         >
           ◑ Alto Contraste
+        </button>
+
+        <button
+          type="button"
+          onClick={abrirVLibras}
+          style={{ ...styles.btnSecondary, fontSize: '13px', padding: '6px 10px' }}
+          title="Abrir tradutor em Libras"
+        >
+          🤟 Libras
         </button>
       </div>
 
