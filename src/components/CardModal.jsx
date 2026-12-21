@@ -12,13 +12,17 @@ export function CardModal({
 }) {
   const [opcaoSelecionada, setOpcaoSelecionada] = useState(null);
   const [respondeu, setRespondeu] = useState(false);
+  const [falando, setFalando] = useState(false);
 
   const ehAltoContraste = modoTema === 'altoContraste';
 
-  // Reseta a pergunta toda vez que uma nova carta é aberta
+  // Reseta a pergunta e para a leitura toda vez que uma nova carta abre ou fecha
   useEffect(() => {
     setOpcaoSelecionada(null);
     setRespondeu(false);
+    window.speechSynthesis?.cancel();
+    setFalando(false);
+    return () => window.speechSynthesis?.cancel();
   }, [cartaAtiva]);
 
   if (!cartaAtiva) return null;
@@ -39,25 +43,97 @@ export function CardModal({
       ? '#fca5a5'
       : '#dc2626';
 
+  const alternarLeituraCarta = () => {
+    if (!('speechSynthesis' in window)) {
+      alert('Seu navegador não suporta leitura por voz.');
+      return;
+    }
+
+    if (falando) {
+      window.speechSynthesis.cancel();
+      setFalando(false);
+      return;
+    }
+
+    const partesTexto = [
+      cartaAtiva.tipo === 'coringa'
+        ? 'Carta Coringa.'
+        : `Território ${cartaAtiva.territorio}.`,
+      `${cartaAtiva.titulo}.`,
+      cartaAtiva.descricao,
+    ];
+
+    if (temPergunta) {
+      partesTexto.push(
+        `Intervenção Técnica: ${cartaAtiva.pergunta.enunciado}`,
+        ...cartaAtiva.pergunta.opcoes
+      );
+      if (respondeu) {
+        partesTexto.push(
+          acertou ? 'Decisão correta! Impacto mitigado.' : 'Decisão incorreta.',
+          cartaAtiva.pergunta.explicacao
+        );
+      }
+    }
+
+    if ((!temPergunta || respondeu) && mostrarDadoReal) {
+      partesTexto.push(`Dado real: ${cartaAtiva.dadoReal}`);
+    }
+
+    const fala = new SpeechSynthesisUtterance(partesTexto.join(' '));
+    fala.lang = 'pt-BR';
+    fala.rate = 1.05;
+    fala.onend = () => setFalando(false);
+    fala.onerror = () => setFalando(false);
+
+    window.speechSynthesis.cancel();
+    setFalando(true);
+    window.speechSynthesis.speak(fala);
+  };
+
   return (
     <div style={styles.modalOverlay}>
       <div style={styles.modal}>
-        <span
+        {/* Cabeçalho com Território e Botão de Áudio */}
+        <div
           style={{
-            ...styles.territoryTag,
-            marginLeft: 0,
-            backgroundColor: ehAltoContraste
-              ? '#facc15'
-              : cartaAtiva.tipo === 'coringa'
-                ? '#fef08a'
-                : '#e2e8f0',
-            color: ehAltoContraste ? '#000000' : '#1e293b',
+            display: 'flex',
+            justifyContent: 'space-between',
+            alignItems: 'center',
+            gap: '8px',
+            flexWrap: 'wrap',
           }}
         >
-          {cartaAtiva.tipo === 'coringa'
-            ? '★ CARTA CORINGA ★'
-            : `Território: ${cartaAtiva.territorio.toUpperCase()}`}
-        </span>
+          <span
+            style={{
+              ...styles.territoryTag,
+              marginLeft: 0,
+              backgroundColor: ehAltoContraste
+                ? '#facc15'
+                : cartaAtiva.tipo === 'coringa'
+                  ? '#fef08a'
+                  : '#e2e8f0',
+              color: ehAltoContraste ? '#000000' : '#1e293b',
+            }}
+          >
+            {cartaAtiva.tipo === 'coringa'
+              ? '★ CARTA CORINGA ★'
+              : `Território: ${cartaAtiva.territorio.toUpperCase()}`}
+          </span>
+
+          <button
+            type="button"
+            onClick={alternarLeituraCarta}
+            style={{
+              ...styles.btnSecondary,
+              fontSize: '0.8rem',
+              padding: '6px 10px',
+            }}
+            aria-pressed={falando}
+          >
+            {falando ? '⏹ Parar Áudio' : '🔊 Ouvir Carta'}
+          </button>
+        </div>
 
         <h3
           style={{
