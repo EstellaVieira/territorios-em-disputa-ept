@@ -20,6 +20,22 @@ export default function App() {
   const darkMode = modoTema === 'escuro' || modoTema === 'altoContraste';
   const styles = getStyles(modoTema, escalaFonte);
 
+    // Carrega o quadrado azul oficial do VLibras sempre fechado no início
+    useEffect(() => {
+      localStorage.removeItem('@vlibras-widget');
+  
+      if (document.getElementById('vlibras-script')) return;
+  
+      const dominio = 'https://vlibras.gov.br';
+      const caminho = '/app/vlibras-plugin.js';
+  
+      const script = document.createElement('script');
+      script.id = 'vlibras-script';
+      script.src = dominio + caminho;
+      script.async = true;
+      document.body.appendChild(script);
+    }, []);  
+
   // Atualiza a cor de fundo da página inteira e salva as preferências
   useEffect(() => {
     localStorage.setItem('modoTema', modoTema);
@@ -37,43 +53,6 @@ export default function App() {
     localStorage.setItem('escalaFonte', escalaFonte);
     document.documentElement.style.fontSize = `${escalaFonte}%`;
   }, [escalaFonte]);
-
-    // Abre ou esconde o tradutor VLibras sob demanda
-    const alternarVLibras = () => {
-      const containerVLibras = document.querySelector('[vw]');
-      if (!containerVLibras) return;
-  
-      const iniciarEAbir = () => {
-        containerVLibras.style.display = 'block';
-        if (!window.__vlibrasIniciado && window.VLibras) {
-          new window.VLibras.Widget('https://vlibras.gov.br');
-          window.__vlibrasIniciado = true;
-        }
-        // Simula o clique no ícone azul do VLibras para abrir o avatar direto
-        setTimeout(() => {
-          const botaoAzul = containerVLibras.querySelector('[vw-access-button]');
-          if (botaoAzul) botaoAzul.click();
-        }, 300);
-      };
-  
-      // Se já está visível, apenas esconde
-      if (containerVLibras.style.display === 'block') {
-        containerVLibras.style.display = 'none';
-        return;
-      }
-  
-      // Se o script já carregou, inicia; senão, injeta o script na hora
-      if (window.VLibras) {
-        iniciarEAbir();
-      } else {
-        const script = document.createElement('script');
-        script.src = 'https://vlibras.gov.br';
-        script.onload = iniciarEAbir;
-        script.onerror = () =>
-          alert('Não foi possível conectar ao servidor do VLibras no momento.');
-        document.body.appendChild(script);
-      }
-    };  
 
   const [fase, setFase] = useState('SETUP');
   const [nomesInput, setNomesInput] = useState([
@@ -327,15 +306,6 @@ export default function App() {
           aria-pressed={modoTema === 'altoContraste'}
         >
           ◑ Alto Contraste
-        </button>
-
-        <button
-          type="button"
-          onClick={alternarVLibras}
-          style={{ ...styles.btnSecondary, fontSize: '13px', padding: '6px 10px' }}
-          title="Abrir ou fechar tradutor em Libras"
-        >
-          🤟 Libras
         </button>
       </div>
 
