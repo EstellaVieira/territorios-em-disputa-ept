@@ -38,21 +38,42 @@ export default function App() {
     document.documentElement.style.fontSize = `${escalaFonte}%`;
   }, [escalaFonte]);
 
-  // Abre ou esconde o tradutor VLibras sob demanda
-  const alternarVLibras = () => {
-    const widgetExistente = document.querySelector('[vw]');
-    if (widgetExistente) {
-      widgetExistente.style.display =
-        widgetExistente.style.display === 'none' ? 'block' : 'none';
-    } else if (window.VLibras) {
-      new window.VLibras.Widget({
-        rootPath: 'https://vlibras.gov.br',
-        position: 'R',
-      });
-    } else {
-      alert('O módulo VLibras ainda está carregando. Tente novamente em instantes.');
-    }
-  };
+    // Abre ou esconde o tradutor VLibras sob demanda
+    const alternarVLibras = () => {
+      const containerVLibras = document.querySelector('[vw]');
+      if (!containerVLibras) return;
+  
+      const iniciarEAbir = () => {
+        containerVLibras.style.display = 'block';
+        if (!window.__vlibrasIniciado && window.VLibras) {
+          new window.VLibras.Widget('https://vlibras.gov.br');
+          window.__vlibrasIniciado = true;
+        }
+        // Simula o clique no ícone azul do VLibras para abrir o avatar direto
+        setTimeout(() => {
+          const botaoAzul = containerVLibras.querySelector('[vw-access-button]');
+          if (botaoAzul) botaoAzul.click();
+        }, 300);
+      };
+  
+      // Se já está visível, apenas esconde
+      if (containerVLibras.style.display === 'block') {
+        containerVLibras.style.display = 'none';
+        return;
+      }
+  
+      // Se o script já carregou, inicia; senão, injeta o script na hora
+      if (window.VLibras) {
+        iniciarEAbir();
+      } else {
+        const script = document.createElement('script');
+        script.src = 'https://vlibras.gov.br';
+        script.onload = iniciarEAbir;
+        script.onerror = () =>
+          alert('Não foi possível conectar ao servidor do VLibras no momento.');
+        document.body.appendChild(script);
+      }
+    };  
 
   const [fase, setFase] = useState('SETUP');
   const [nomesInput, setNomesInput] = useState([
