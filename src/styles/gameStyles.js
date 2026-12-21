@@ -30,8 +30,8 @@ const temas = {
     labelCor: '#e2e8f0',
     inputBorda: '#475569',
     inputFundo: '#0f172a',
-    btnActionFundo: '#334155',
-    btnActionTexto: '#f8fafc',
+    btnActionFundo: '#16a34a',
+    btnActionTexto: '#ffffff',
     effectBoxFundo: '#0f172a',
     realDataFundo: '#172554',
     realDataTexto: '#bfdbfe',
@@ -48,8 +48,10 @@ export const getStyles = (darkMode = false) => {
     container: {
       fontFamily: 'system-ui, sans-serif',
       maxWidth: '960px',
+      width: '100%',
+      boxSizing: 'border-box',
       margin: '0 auto',
-      padding: '20px',
+      padding: '12px', 
       color: cor.containerTexto,
       transition: 'color 0.3s ease',
     },
@@ -74,7 +76,7 @@ export const getStyles = (darkMode = false) => {
 
     card: {
       background: cor.cardFundo,
-      padding: '24px',
+      padding: '16px', 
       borderRadius: '12px',
       boxShadow: '0 4px 12px rgba(0,0,0,0.08)',
       transition: 'background 0.3s ease',
@@ -139,6 +141,7 @@ export const getStyles = (darkMode = false) => {
 
     turnBar: {
       display: 'flex',
+      flexWrap: 'wrap', 
       justifyContent: 'space-between',
       alignItems: 'center',
       background: cor.cardFundo,
@@ -146,7 +149,7 @@ export const getStyles = (darkMode = false) => {
       borderRadius: '10px',
       marginBottom: '16px',
       boxShadow: '0 2px 8px rgba(0,0,0,0.06)',
-      gap: '8px',
+      gap: '10px',
     },
 
     badgeTurn: {
@@ -224,10 +227,14 @@ export const getStyles = (darkMode = false) => {
       color: cor.containerTexto,
       maxWidth: '480px',
       width: '100%',
-      padding: '24px',
+      maxHeight: '88vh',
+      overflowY: 'auto',  
+      boxSizing: 'border-box',
+      padding: '20px',
       borderRadius: '12px',
       boxShadow: '0 10px 25px rgba(0,0,0,0.2)',
     },
+
 
     effectBox: {
       background: cor.effectBoxFundo,

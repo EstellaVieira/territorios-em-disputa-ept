@@ -1,7 +1,13 @@
 import React from 'react';
 import { styles as defaultStyles } from '../styles/gameStyles';
 
-export function EndScreen({ styles = defaultStyles, vencedor, jogadores, onReiniciar }) {
+export function EndScreen({
+  styles = defaultStyles,
+  darkMode = false,
+  vencedor,
+  jogadores,
+  onReiniciar,
+}) {
   // Ordena o ranking do maior avanço para o menor
   const ranking = [...jogadores].sort((a, b) => b.posicao - a.posicao);
 
@@ -10,8 +16,8 @@ export function EndScreen({ styles = defaultStyles, vencedor, jogadores, onReini
       {/* Banner de Destaque do Vencedor */}
       <div
         style={{
-          backgroundColor: '#f0fdf4',
-          border: '1px solid #bbf7d0',
+          backgroundColor: darkMode ? '#052e16' : '#f0fdf4',
+          border: `1px solid ${darkMode ? '#166534' : '#bbf7d0'}`,
           borderRadius: '10px',
           padding: '20px',
           textAlign: 'center',
@@ -32,15 +38,26 @@ export function EndScreen({ styles = defaultStyles, vencedor, jogadores, onReini
           🏁 Partida Encerrada
         </span>
         <h2
-          style={{ color: '#14532d', margin: '12px 0 4px', fontSize: '1.6rem' }}
+          style={{
+            color: darkMode ? '#4ade80' : '#14532d',
+            margin: '12px 0 4px',
+            fontSize: '1.6rem',
+          }}
         >
           Vencedor: {vencedor.nome}
         </h2>
-        <p style={{ margin: 0, color: '#334155' }}>
+        <p style={{ margin: 0, color: darkMode ? '#cbd5e1' : '#334155' }}>
           Território final:{' '}
           <strong
             style={{
-              color: vencedor.territorio === 'nobre' ? '#1e40af' : '#991b1b',
+              color:
+                vencedor.territorio === 'nobre'
+                  ? darkMode
+                    ? '#93c5fd'
+                    : '#1e40af'
+                  : darkMode
+                  ? '#fca5a5'
+                  : '#991b1b',
             }}
           >
             {vencedor.territorio === 'nobre' ? 'Área Nobre' : 'Área Periférica'}
@@ -50,7 +67,11 @@ export function EndScreen({ styles = defaultStyles, vencedor, jogadores, onReini
 
       {/* Relatório em Grade de Cartões */}
       <h3
-        style={{ color: '#0f172a', marginBottom: '12px', fontSize: '1.15rem' }}
+        style={{
+          color: darkMode ? '#f1f5f9' : '#0f172a',
+          marginBottom: '12px',
+          fontSize: '1.15rem',
+        }}
       >
         📊 Relatório de Desigualdade na Partida
       </h3>
@@ -69,8 +90,10 @@ export function EndScreen({ styles = defaultStyles, vencedor, jogadores, onReini
             <div
               key={j.id}
               style={{
-                backgroundColor: '#f8fafc',
-                border: '1px solid #e2e8f0',
+                backgroundColor: darkMode ? '#0f172a' : '#f8fafc',
+                borderTop: `1px solid ${darkMode ? '#334155' : '#e2e8f0'}`,
+                borderRight: `1px solid ${darkMode ? '#334155' : '#e2e8f0'}`,
+                borderBottom: `1px solid ${darkMode ? '#334155' : '#e2e8f0'}`,
                 borderLeft: `5px solid ${isNobre ? '#2563eb' : '#dc2626'}`,
                 borderRadius: '8px',
                 padding: '12px 14px',
@@ -86,7 +109,12 @@ export function EndScreen({ styles = defaultStyles, vencedor, jogadores, onReini
                   alignItems: 'center',
                 }}
               >
-                <strong style={{ color: '#0f172a', fontSize: '1rem' }}>
+                <strong
+                  style={{
+                    color: darkMode ? '#f1f5f9' : '#0f172a',
+                    fontSize: '1rem',
+                  }}
+                >
                   {index + 1}º {j.nome}
                 </strong>
                 <span
@@ -108,7 +136,7 @@ export function EndScreen({ styles = defaultStyles, vencedor, jogadores, onReini
                   display: 'flex',
                   justifyContent: 'space-between',
                   fontSize: '0.88rem',
-                  color: '#475569',
+                  color: darkMode ? '#94a3b8' : '#475569',
                 }}
               >
                 <span>
@@ -116,7 +144,7 @@ export function EndScreen({ styles = defaultStyles, vencedor, jogadores, onReini
                 </span>
                 <span>
                   Bloqueios:{' '}
-                  <strong style={{ color: '#dc2626' }}>
+                  <strong style={{ color: darkMode ? '#fca5a5' : '#dc2626' }}>
                     {j.cartasNegativas}
                   </strong>
                 </span>
@@ -132,7 +160,7 @@ export function EndScreen({ styles = defaultStyles, vencedor, jogadores, onReini
           style={{
             marginTop: 0,
             marginBottom: '10px',
-            color: '#14532d',
+            color: darkMode ? '#4ade80' : '#14532d',
             fontSize: '1.05rem',
           }}
         >
@@ -143,7 +171,7 @@ export function EndScreen({ styles = defaultStyles, vencedor, jogadores, onReini
             margin: 0,
             paddingLeft: '20px',
             lineHeight: '1.6',
-            color: '#1e293b',
+            color: darkMode ? '#e2e8f0' : '#1e293b',
           }}
         >
           <li style={{ marginBottom: '8px' }}>

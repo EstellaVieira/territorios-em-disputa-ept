@@ -6,7 +6,7 @@ import { BoardScreen } from './components/BoardScreen';
 import { CardModal } from './components/CardModal';
 import { EndScreen } from './components/EndScreen';
 
-const TOTAL_CASAS = 12;
+const TOTAL_CASAS = 13;
 
 export default function App() {
   // Estado do tema (lembra a escolha do usuário no navegador)
@@ -186,6 +186,7 @@ export default function App() {
       {fase === 'SETUP' && (
         <SetupScreen
           styles={styles}
+          darkMode={darkMode}
           nomesInput={nomesInput}
           onNomeChange={handleNomeChange}
           onIniciarJogo={iniciarJogo}
@@ -195,6 +196,7 @@ export default function App() {
       {fase === 'JOGANDO' && (
         <BoardScreen
           styles={styles}
+          darkMode={darkMode}
           jogadores={jogadores}
           turnoAtual={turnoAtual}
           cartaAtiva={cartaAtiva}
@@ -207,6 +209,7 @@ export default function App() {
 
       <CardModal
         styles={styles}
+        darkMode={darkMode}
         cartaAtiva={cartaAtiva}
         mostrarDadoReal={mostrarDadoReal}
         onToggleDadoReal={() => setMostrarDadoReal(!mostrarDadoReal)}
@@ -216,6 +219,7 @@ export default function App() {
       {fase === 'FIM' && vencedor && (
         <EndScreen
           styles={styles}
+          darkMode={darkMode}
           vencedor={vencedor}
           jogadores={jogadores}
           onReiniciar={() => setFase('SETUP')}

@@ -3,6 +3,7 @@ import { styles as defaultStyles } from '../styles/gameStyles';
 
 export function CardModal({
   styles = defaultStyles,
+  darkMode = false,
   cartaAtiva,
   mostrarDadoReal,
   onToggleDadoReal,
@@ -26,22 +27,42 @@ export function CardModal({
             ? '★ CARTA CORINGA ★'
             : `Território: ${cartaAtiva.territorio.toUpperCase()}`}
         </span>
-        <h3 style={{ marginTop: '12px', color: '#0f172a' }}>
+        <h3
+          style={{
+            marginTop: '12px',
+            color: darkMode ? '#f8fafc' : '#0f172a',
+          }}
+        >
           {cartaAtiva.titulo}
         </h3>
-        <p style={{ lineHeight: '1.5', color: '#334155' }}>
+        <p
+          style={{
+            lineHeight: '1.5',
+            color: darkMode ? '#cbd5e1' : '#334155',
+          }}
+        >
           {cartaAtiva.descricao}
         </p>
 
         <div style={styles.effectBox}>
           <strong>Consequência no Tabuleiro: </strong>
           {cartaAtiva.efeitoCasas > 0 && (
-            <span style={{ color: '#16a34a', fontWeight: 'bold' }}>
+            <span
+              style={{
+                color: darkMode ? '#4ade80' : '#16a34a',
+                fontWeight: 'bold',
+              }}
+            >
               Avance {cartaAtiva.efeitoCasas} casa(s)
             </span>
           )}
           {cartaAtiva.efeitoCasas < 0 && (
-            <span style={{ color: '#dc2626', fontWeight: 'bold' }}>
+            <span
+              style={{
+                color: darkMode ? '#fca5a5' : '#dc2626',
+                fontWeight: 'bold',
+              }}
+            >
               Volte {Math.abs(cartaAtiva.efeitoCasas)} casa(s)
             </span>
           )}
@@ -52,7 +73,11 @@ export function CardModal({
           {/* Penalidade de Pular Rodadas */}
           {cartaAtiva.pularTurnos > 0 && (
             <div
-              style={{ color: '#dc2626', marginTop: '4px', fontWeight: 'bold' }}
+              style={{
+                color: darkMode ? '#fca5a5' : '#dc2626',
+                marginTop: '4px',
+                fontWeight: 'bold',
+              }}
             >
               ⏸ Fique {cartaAtiva.pularTurnos} rodada(s) sem jogar!
             </div>
@@ -61,7 +86,11 @@ export function CardModal({
           {/* Bônus de Jogar Novamente */}
           {cartaAtiva.jogarNovamente && (
             <div
-              style={{ color: '#16a34a', marginTop: '4px', fontWeight: 'bold' }}
+              style={{
+                color: darkMode ? '#4ade80' : '#16a34a',
+                marginTop: '4px',
+                fontWeight: 'bold',
+              }}
             >
               🎲 Bônus: Jogue novamente!
             </div>
@@ -73,7 +102,11 @@ export function CardModal({
               style={{
                 color:
                   cartaAtiva.mudarTerritorio === 'nobre'
-                    ? '#2563eb'
+                    ? darkMode
+                      ? '#93c5fd'
+                      : '#2563eb'
+                    : darkMode
+                    ? '#fca5a5'
                     : '#dc2626',
                 marginTop: '4px',
                 fontWeight: 'bold',
@@ -87,7 +120,13 @@ export function CardModal({
         </div>
 
         <div style={{ marginTop: '12px' }}>
-          <button onClick={onToggleDadoReal} style={styles.btnLink}>
+          <button
+            onClick={onToggleDadoReal}
+            style={{
+              ...styles.btnLink,
+              color: darkMode ? '#60a5fa' : '#2563eb',
+            }}
+          >
             {mostrarDadoReal
               ? 'Ocultar Dado Real'
               : '📊 Ver Dado Real / Base Científica'}

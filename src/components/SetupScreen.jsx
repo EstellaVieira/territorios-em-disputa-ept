@@ -1,7 +1,13 @@
 import React from 'react';
 import { styles as defaultStyles } from '../styles/gameStyles';
 
-export function SetupScreen({ styles = defaultStyles, nomesInput, onNomeChange, onIniciarJogo }) {
+export function SetupScreen({
+  styles = defaultStyles,
+  darkMode = false,
+  nomesInput,
+  onNomeChange,
+  onIniciarJogo,
+}) {
   return (
     <div style={{ ...styles.card, textAlign: 'left' }}>
       <header style={styles.header}>
@@ -10,15 +16,16 @@ export function SetupScreen({ styles = defaultStyles, nomesInput, onNomeChange, 
         </h2>
       </header>
 
-      {/* Banner Superior (Mesmo estilo da Tela Final) */}
+      {/* Banner Superior */}
       <div
         style={{
-          backgroundColor: '#f0fdf4',
-          border: '1px solid #bbf7d0',
+          backgroundColor: darkMode ? '#052e16' : '#f0fdf4',
+          border: `1px solid ${darkMode ? '#166534' : '#bbf7d0'}`,
           borderRadius: '10px',
           padding: '20px',
           textAlign: 'center',
           marginBottom: '24px',
+          transition: 'background-color 0.3s ease',
         }}
       >
         <span
@@ -35,24 +42,28 @@ export function SetupScreen({ styles = defaultStyles, nomesInput, onNomeChange, 
           ⚙️ Configuração da Partida
         </span>
         <h2
-          style={{ color: '#14532d', margin: '12px 0 6px', fontSize: '1.5rem' }}
+          style={{
+            color: darkMode ? '#4ade80' : '#14532d',
+            margin: '12px 0 6px',
+            fontSize: '1.5rem',
+          }}
         >
           6 Jogadores ou Equipes
         </h2>
         <p
           style={{
             margin: 0,
-            color: '#334155',
+            color: darkMode ? '#cbd5e1' : '#334155',
             fontSize: '0.95rem',
             lineHeight: '1.5',
           }}
         >
           O sistema sorteará automaticamente{' '}
-          <strong style={{ color: '#991b1b' }}>
+          <strong style={{ color: darkMode ? '#fca5a5' : '#991b1b' }}>
             4 equipes para a Área Periférica
           </strong>{' '}
           e{' '}
-          <strong style={{ color: '#1e40af' }}>
+          <strong style={{ color: darkMode ? '#93c5fd' : '#1e40af' }}>
             2 equipes para a Área Nobre
           </strong>
           .
@@ -61,7 +72,11 @@ export function SetupScreen({ styles = defaultStyles, nomesInput, onNomeChange, 
 
       {/* Título da Seção de Cadastro */}
       <h3
-        style={{ color: '#0f172a', marginBottom: '12px', fontSize: '1.1rem' }}
+        style={{
+          color: darkMode ? '#f1f5f9' : '#0f172a',
+          marginBottom: '12px',
+          fontSize: '1.1rem',
+        }}
       >
         👥 Identificação dos Participantes
       </h3>
@@ -79,8 +94,8 @@ export function SetupScreen({ styles = defaultStyles, nomesInput, onNomeChange, 
           <div
             key={index}
             style={{
-              backgroundColor: '#f8fafc',
-              border: '1px solid #e2e8f0',
+              backgroundColor: darkMode ? '#0f172a' : '#f8fafc',
+              border: `1px solid ${darkMode ? '#334155' : '#e2e8f0'}`,
               borderLeft: '5px solid #16a34a',
               borderRadius: '8px',
               padding: '12px 14px',
@@ -93,7 +108,7 @@ export function SetupScreen({ styles = defaultStyles, nomesInput, onNomeChange, 
               style={{
                 fontSize: '0.82rem',
                 fontWeight: 'bold',
-                color: '#475569',
+                color: darkMode ? '#94a3b8' : '#475569',
                 textTransform: 'uppercase',
               }}
             >
@@ -104,16 +119,13 @@ export function SetupScreen({ styles = defaultStyles, nomesInput, onNomeChange, 
               value={nome}
               onChange={(e) => onNomeChange(index, e.target.value)}
               placeholder={`Nome da Equipe ${index + 1}`}
-              style={{
-                ...styles.input,
-                backgroundColor: '#ffffff',
-              }}
+              style={styles.input}
             />
           </div>
         ))}
       </div>
 
-      {/* Caixa Informativa (Mesmo estilo da Caixa de Debriefing) */}
+      {/* Caixa Informativa */}
       <div
         style={{
           ...styles.debriefingBox,
@@ -125,7 +137,7 @@ export function SetupScreen({ styles = defaultStyles, nomesInput, onNomeChange, 
           style={{
             marginTop: 0,
             marginBottom: '6px',
-            color: '#14532d',
+            color: darkMode ? '#4ade80' : '#14532d',
             fontSize: '0.98rem',
           }}
         >
@@ -135,7 +147,7 @@ export function SetupScreen({ styles = defaultStyles, nomesInput, onNomeChange, 
           style={{
             margin: 0,
             fontSize: '0.9rem',
-            color: '#1e293b',
+            color: darkMode ? '#e2e8f0' : '#1e293b',
             lineHeight: '1.5',
           }}
         >
