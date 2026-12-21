@@ -48,7 +48,7 @@ export default function App() {
 
   // Sorteio Assimétrico idêntico ao TCC: 4 Periferia e 2 Área Nobre
   const iniciarJogo = () => {
-    const papeis = [
+    const papeisEmbaralhados = [
       'periferica',
       'periferica',
       'periferica',
@@ -56,7 +56,12 @@ export default function App() {
       'nobre',
       'nobre',
     ];
-    const papeisEmbaralhados = papeis.sort(() => Math.random() - 0.5);
+
+    // Embaralhamento uniforme (Fisher-Yates)
+    for (let i = papeisEmbaralhados.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [papeisEmbaralhados[i], papeisEmbaralhados[j]] = [papeisEmbaralhados[j], papeisEmbaralhados[i]];
+    }
 
     const listaJogadores = nomesInput.map((nome, idx) => ({
       id: idx,
