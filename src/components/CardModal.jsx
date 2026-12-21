@@ -4,6 +4,7 @@ import { styles as defaultStyles } from '../styles/gameStyles';
 export function CardModal({
   styles = defaultStyles,
   darkMode = false,
+  modoTema = 'claro',
   cartaAtiva,
   mostrarDadoReal,
   onToggleDadoReal,
@@ -11,6 +12,8 @@ export function CardModal({
 }) {
   const [opcaoSelecionada, setOpcaoSelecionada] = useState(null);
   const [respondeu, setRespondeu] = useState(false);
+
+  const ehAltoContraste = modoTema === 'altoContraste';
 
   // Reseta a pergunta toda vez que uma nova carta é aberta
   useEffect(() => {
@@ -24,6 +27,18 @@ export function CardModal({
   const acertou =
     temPergunta && opcaoSelecionada === cartaAtiva.pergunta.respostaCorreta;
 
+  // Cores auxiliares adaptadas para Claro, Escuro e Alto Contraste
+  const corPositiva = ehAltoContraste
+    ? '#facc15'
+    : darkMode
+      ? '#4ade80'
+      : '#16a34a';
+  const corNegativa = ehAltoContraste
+    ? '#ffffff'
+    : darkMode
+      ? '#fca5a5'
+      : '#dc2626';
+
   return (
     <div style={styles.modalOverlay}>
       <div style={styles.modal}>
@@ -31,9 +46,12 @@ export function CardModal({
           style={{
             ...styles.territoryTag,
             marginLeft: 0,
-            backgroundColor:
-              cartaAtiva.tipo === 'coringa' ? '#fef08a' : '#e2e8f0',
-            color: '#1e293b',
+            backgroundColor: ehAltoContraste
+              ? '#facc15'
+              : cartaAtiva.tipo === 'coringa'
+                ? '#fef08a'
+                : '#e2e8f0',
+            color: ehAltoContraste ? '#000000' : '#1e293b',
           }}
         >
           {cartaAtiva.tipo === 'coringa'
@@ -41,29 +59,61 @@ export function CardModal({
             : `Território: ${cartaAtiva.territorio.toUpperCase()}`}
         </span>
 
-        <h3 style={{ marginTop: '12px', color: darkMode ? '#f8fafc' : '#0f172a' }}>
+        <h3
+          style={{
+            marginTop: '12px',
+            color: ehAltoContraste
+              ? '#facc15'
+              : darkMode
+                ? '#f8fafc'
+                : '#0f172a',
+          }}
+        >
           {cartaAtiva.titulo}
         </h3>
-        <p style={{ lineHeight: '1.5', color: darkMode ? '#cbd5e1' : '#334155' }}>
+        <p
+          style={{
+            lineHeight: '1.5',
+            color: ehAltoContraste
+              ? '#ffffff'
+              : darkMode
+                ? '#cbd5e1'
+                : '#334155',
+          }}
+        >
           {cartaAtiva.descricao}
         </p>
 
         {/* Bloco da Pergunta Técnica (Modelo B) */}
         {temPergunta && (
           <div
-            style={{
-              marginTop: '14px',
-              padding: '14px',
-              borderRadius: '10px',
-              backgroundColor: darkMode ? '#0f172a' : '#f1f5f9',
-              border: `1px solid ${darkMode ? '#334155' : '#cbd5e1'}`,
-            }}
+            style={
+              ehAltoContraste
+                ? {
+                  marginTop: '14px',
+                  padding: '14px',
+                  borderRadius: '10px',
+                  backgroundColor: '#000000',
+                  border: '2px solid #facc15',
+                }
+                : {
+                  marginTop: '14px',
+                  padding: '14px',
+                  borderRadius: '10px',
+                  backgroundColor: darkMode ? '#0f172a' : '#f1f5f9',
+                  border: `1px solid ${darkMode ? '#334155' : '#cbd5e1'}`,
+                }
+            }
           >
             <strong
               style={{
                 display: 'block',
                 fontSize: '0.9rem',
-                color: darkMode ? '#4ade80' : '#15803d',
+                color: ehAltoContraste
+                  ? '#facc15'
+                  : darkMode
+                    ? '#4ade80'
+                    : '#15803d',
                 marginBottom: '6px',
               }}
             >
@@ -74,30 +124,59 @@ export function CardModal({
                 margin: '0 0 10px 0',
                 fontSize: '0.92rem',
                 fontWeight: '600',
-                color: darkMode ? '#f1f5f9' : '#0f172a',
+                color: ehAltoContraste
+                  ? '#ffffff'
+                  : darkMode
+                    ? '#f1f5f9'
+                    : '#0f172a',
               }}
             >
               {cartaAtiva.pergunta.enunciado}
             </p>
 
-            <div style={{ display: 'flex', flexDirection: 'column', gap: '6px' }}>
+            <div style={{ display: 'flex', flexDirection: 'column', gap: '8px' }}>
               {cartaAtiva.pergunta.opcoes.map((opcao, idx) => {
                 const selecionada = opcaoSelecionada === idx;
                 const ehCorreta = idx === cartaAtiva.pergunta.respostaCorreta;
 
-                let borda = `1px solid ${darkMode ? '#334155' : '#cbd5e1'}`;
-                let fundo = darkMode ? '#1e293b' : '#ffffff';
+                let borda = ehAltoContraste
+                  ? '2px solid #facc15'
+                  : `1px solid ${darkMode ? '#334155' : '#cbd5e1'}`;
+                let fundo = ehAltoContraste
+                  ? '#000000'
+                  : darkMode
+                    ? '#1e293b'
+                    : '#ffffff';
+                let texto = ehAltoContraste
+                  ? '#ffffff'
+                  : darkMode
+                    ? '#f1f5f9'
+                    : '#1e293b';
 
-                if (respondeu) {
-                  if (ehCorreta) {
-                    borda = '2px solid #16a34a';
-                    fundo = darkMode ? '#052e16' : '#dcfce7';
-                  } else if (selecionada && !ehCorreta) {
-                    borda = '2px solid #dc2626';
-                    fundo = darkMode ? '#450a0a' : '#fee2e2';
+                if (ehAltoContraste) {
+                  if (respondeu) {
+                    if (ehCorreta) {
+                      fundo = '#facc15';
+                      texto = '#000000';
+                    } else if (selecionada && !ehCorreta) {
+                      borda = '2px dashed #ffffff';
+                    }
+                  } else if (selecionada) {
+                    fundo = '#facc15';
+                    texto = '#000000';
                   }
-                } else if (selecionada) {
-                  borda = '2px solid #2563eb';
+                } else {
+                  if (respondeu) {
+                    if (ehCorreta) {
+                      borda = '2px solid #16a34a';
+                      fundo = darkMode ? '#052e16' : '#dcfce7';
+                    } else if (selecionada && !ehCorreta) {
+                      borda = '2px solid #dc2626';
+                      fundo = darkMode ? '#450a0a' : '#fee2e2';
+                    }
+                  } else if (selecionada) {
+                    borda = '2px solid #2563eb';
+                  }
                 }
 
                 return (
@@ -108,11 +187,15 @@ export function CardModal({
                     onClick={() => setOpcaoSelecionada(idx)}
                     style={{
                       textAlign: 'left',
-                      padding: '8px 12px',
+                      padding: '10px 12px',
                       borderRadius: '8px',
                       border: borda,
                       backgroundColor: fundo,
-                      color: darkMode ? '#f1f5f9' : '#1e293b',
+                      color: texto,
+                      fontWeight:
+                        selecionada || (respondeu && ehCorreta)
+                          ? 'bold'
+                          : 'normal',
                       fontSize: '0.88rem',
                       cursor: respondeu ? 'default' : 'pointer',
                     }}
@@ -130,7 +213,7 @@ export function CardModal({
                 onClick={() => setRespondeu(true)}
                 style={{
                   ...styles.btnAction,
-                  marginTop: '10px',
+                  marginTop: '12px',
                   width: '100%',
                   opacity: opcaoSelecionada === null ? 0.5 : 1,
                 }}
@@ -139,28 +222,42 @@ export function CardModal({
               </button>
             ) : (
               <div
-                style={{
-                  marginTop: '10px',
-                  padding: '10px',
-                  borderRadius: '8px',
-                  fontSize: '0.86rem',
-                  backgroundColor: acertou
-                    ? darkMode
-                      ? '#052e16'
-                      : '#dcfce7'
-                    : darkMode
-                    ? '#450a0a'
-                    : '#fee2e2',
-                  color: acertou
-                    ? darkMode
-                      ? '#86efac'
-                      : '#166534'
-                    : darkMode
-                    ? '#fca5a5'
-                    : '#991b1b',
-                }}
+                style={
+                  ehAltoContraste
+                    ? {
+                      marginTop: '12px',
+                      padding: '10px',
+                      borderRadius: '8px',
+                      fontSize: '0.86rem',
+                      backgroundColor: '#000000',
+                      border: '2px solid #facc15',
+                      color: '#ffffff',
+                    }
+                    : {
+                      marginTop: '12px',
+                      padding: '10px',
+                      borderRadius: '8px',
+                      fontSize: '0.86rem',
+                      backgroundColor: acertou
+                        ? darkMode
+                          ? '#052e16'
+                          : '#dcfce7'
+                        : darkMode
+                          ? '#450a0a'
+                          : '#fee2e2',
+                      color: acertou
+                        ? darkMode
+                          ? '#86efac'
+                          : '#166534'
+                        : darkMode
+                          ? '#fca5a5'
+                          : '#991b1b',
+                    }
+                }
               >
-                <strong>
+                <strong
+                  style={{ color: ehAltoContraste ? '#facc15' : undefined }}
+                >
                   {acertou
                     ? '✅ Decisão correta! Impacto mitigado.'
                     : '❌ Decisão incorreta. A consequência original será aplicada.'}
@@ -179,37 +276,65 @@ export function CardModal({
             <div style={styles.effectBox}>
               <strong>Consequência Aplicada: </strong>
               {cartaAtiva.efeitoCasas > 0 && (
-                <span style={{ color: darkMode ? '#4ade80' : '#16a34a', fontWeight: 'bold' }}>
-                  Avance {acertou ? cartaAtiva.efeitoCasas + 1 : cartaAtiva.efeitoCasas} casa(s)
+                <span style={{ color: corPositiva, fontWeight: 'bold' }}>
+                  Avance{' '}
+                  {acertou
+                    ? cartaAtiva.efeitoCasas + 1
+                    : cartaAtiva.efeitoCasas}{' '}
+                  casa(s)
                   {acertou && ' (inclui +1 bônus técnico)'}
                 </span>
               )}
               {cartaAtiva.efeitoCasas < 0 && (
-                <span style={{ color: darkMode ? '#fca5a5' : '#dc2626', fontWeight: 'bold' }}>
+                <span style={{ color: corNegativa, fontWeight: 'bold' }}>
                   {acertou && cartaAtiva.efeitoCasas === -1
                     ? 'Impacto mitigado: mantém posição atual!'
-                    : `Volte ${Math.abs(acertou ? cartaAtiva.efeitoCasas + 1 : cartaAtiva.efeitoCasas)} casa(s)`}
+                    : `Volte ${Math.abs(
+                      acertou
+                        ? cartaAtiva.efeitoCasas + 1
+                        : cartaAtiva.efeitoCasas
+                    )} casa(s)`}
                 </span>
               )}
               {cartaAtiva.pularTurnos > 0 && (
-                <div style={{ color: darkMode ? '#fca5a5' : '#dc2626', marginTop: '4px', fontWeight: 'bold' }}>
+                <div
+                  style={{
+                    color: corNegativa,
+                    marginTop: '4px',
+                    fontWeight: 'bold',
+                  }}
+                >
                   {acertou && cartaAtiva.pularTurnos === 1
                     ? '⏸ Bloqueio evitado pela ação técnica!'
-                    : `⏸ Fique ${acertou ? cartaAtiva.pularTurnos - 1 : cartaAtiva.pularTurnos} rodada(s) sem jogar!`}
+                    : `⏸ Fique ${acertou
+                      ? cartaAtiva.pularTurnos - 1
+                      : cartaAtiva.pularTurnos
+                    } rodada(s) sem jogar!`}
                 </div>
               )}
               {cartaAtiva.jogarNovamente && (
-                <div style={{ color: darkMode ? '#4ade80' : '#16a34a', marginTop: '4px', fontWeight: 'bold' }}>
+                <div
+                  style={{
+                    color: corPositiva,
+                    marginTop: '4px',
+                    fontWeight: 'bold',
+                  }}
+                >
                   🎲 Bônus: Jogue novamente!
                 </div>
               )}
               {cartaAtiva.mudarTerritorio && (
                 <div
                   style={{
-                    color:
-                      cartaAtiva.mudarTerritorio === 'nobre'
-                        ? darkMode ? '#93c5fd' : '#2563eb'
-                        : darkMode ? '#fca5a5' : '#dc2626',
+                    color: ehAltoContraste
+                      ? '#facc15'
+                      : cartaAtiva.mudarTerritorio === 'nobre'
+                        ? darkMode
+                          ? '#93c5fd'
+                          : '#2563eb'
+                        : darkMode
+                          ? '#fca5a5'
+                          : '#dc2626',
                     marginTop: '4px',
                     fontWeight: 'bold',
                   }}
@@ -223,10 +348,15 @@ export function CardModal({
 
             <div style={{ marginTop: '12px' }}>
               <button
+                type="button"
                 onClick={onToggleDadoReal}
                 style={{
                   ...styles.btnLink,
-                  color: darkMode ? '#60a5fa' : '#2563eb',
+                  color: ehAltoContraste
+                    ? '#facc15'
+                    : darkMode
+                      ? '#60a5fa'
+                      : '#2563eb',
                 }}
               >
                 {mostrarDadoReal
@@ -239,6 +369,7 @@ export function CardModal({
             </div>
 
             <button
+              type="button"
               onClick={() => onAplicarEfeito(acertou)}
               style={{ ...styles.btnPrimary, width: '100%', marginTop: '16px' }}
             >

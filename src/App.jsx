@@ -343,11 +343,13 @@ export default function App() {
       <CardModal
         styles={styles}
         darkMode={darkMode}
+        modoTema={modoTema}
         cartaAtiva={cartaAtiva}
         mostrarDadoReal={mostrarDadoReal}
         onToggleDadoReal={() => setMostrarDadoReal(!mostrarDadoReal)}
         onAplicarEfeito={aplicarEfeitoCarta}
       />
+
       {fase === 'FIM' && vencedor && (
         <EndScreen
           styles={styles}
