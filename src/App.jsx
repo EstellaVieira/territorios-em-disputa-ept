@@ -9,20 +9,50 @@ import { EndScreen } from './components/EndScreen';
 const TOTAL_CASAS = 13;
 
 export default function App() {
-  // Estado do tema (lembra a escolha do usuário no navegador)
-  const [darkMode, setDarkMode] = useState(() => {
-    return localStorage.getItem('darkMode') === 'true';
+  // Estados de acessibilidade visual (tema e tamanho da fonte)
+  const [modoTema, setModoTema] = useState(() => {
+    return localStorage.getItem('modoTema') || 'claro';
+  });
+  const [escalaFonte, setEscalaFonte] = useState(() => {
+    return Number(localStorage.getItem('escalaFonte')) || 100;
   });
 
-  const styles = getStyles(darkMode);
+  const darkMode = modoTema === 'escuro' || modoTema === 'altoContraste';
+  const styles = getStyles(modoTema, escalaFonte);
 
-  // Atualiza a cor de fundo da página inteira ao trocar o tema
+  // Atualiza a cor de fundo da página inteira e salva as preferências
   useEffect(() => {
-    localStorage.setItem('darkMode', darkMode);
-    document.body.style.backgroundColor = darkMode ? '#0f172a' : '#f8fafc';
+    localStorage.setItem('modoTema', modoTema);
+    const fundos = {
+      claro: '#f8fafc',
+      escuro: '#0f172a',
+      altoContraste: '#000000',
+    };
+    document.body.style.backgroundColor = fundos[modoTema] || '#f8fafc';
     document.body.style.transition = 'background-color 0.3s ease';
     document.body.style.margin = '0';
-  }, [darkMode]);
+  }, [modoTema]);
+
+  useEffect(() => {
+    localStorage.setItem('escalaFonte', escalaFonte);
+    document.documentElement.style.fontSize = `${escalaFonte}%`;
+  }, [escalaFonte]);
+
+  // Abre ou esconde o tradutor VLibras sob demanda
+  const alternarVLibras = () => {
+    const widgetExistente = document.querySelector('[vw]');
+    if (widgetExistente) {
+      widgetExistente.style.display =
+        widgetExistente.style.display === 'none' ? 'block' : 'none';
+    } else if (window.VLibras) {
+      new window.VLibras.Widget({
+        rootPath: 'https://vlibras.gov.br',
+        position: 'R',
+      });
+    } else {
+      alert('O módulo VLibras ainda está carregando. Tente novamente em instantes.');
+    }
+  };
 
   const [fase, setFase] = useState('SETUP');
   const [nomesInput, setNomesInput] = useState([
@@ -150,7 +180,7 @@ export default function App() {
       }
     }
 
-    // Cálculo de mitigação (Modelo B)
+    // Cálculo de mitigação
     let casasFinal = cartaAtiva.efeitoCasas || 0;
     let pulosFinal = cartaAtiva.pularTurnos || 0;
 
@@ -217,20 +247,72 @@ export default function App() {
 
   return (
     <div style={styles.container}>
-      {/* Botão de alternar Modo Claro / Escuro */}
+      {/* Barra de Acessibilidade */}
       <div
+        role="region"
+        aria-label="Ferramentas de acessibilidade"
         style={{
           display: 'flex',
+          flexWrap: 'wrap',
           justifyContent: 'flex-end',
+          gap: '8px',
           marginBottom: '12px',
         }}
       >
         <button
           type="button"
-          onClick={() => setDarkMode(!darkMode)}
+          onClick={() => setEscalaFonte((f) => Math.max(85, f - 10))}
+          style={styles.btnSecondary}
+          title="Diminuir tamanho do texto"
+          aria-label="Diminuir fonte"
+        >
+          A-
+        </button>
+        <button
+          type="button"
+          onClick={() => setEscalaFonte(100)}
+          style={styles.btnSecondary}
+          title="Tamanho padrão do texto"
+          aria-label="Resetar fonte"
+        >
+          A
+        </button>
+        <button
+          type="button"
+          onClick={() => setEscalaFonte((f) => Math.min(130, f + 10))}
+          style={styles.btnSecondary}
+          title="Aumentar tamanho do texto"
+          aria-label="Aumentar fonte"
+        >
+          A+
+        </button>
+
+        <button
+          type="button"
+          onClick={() => setModoTema(modoTema === 'escuro' ? 'claro' : 'escuro')}
           style={styles.btnSecondary}
         >
-          {darkMode ? '☀️ Modo Claro' : '🌙 Modo Escuro'}
+          {modoTema === 'escuro' ? '☀️ Claro' : '🌙 Escuro'}
+        </button>
+
+        <button
+          type="button"
+          onClick={() =>
+            setModoTema(modoTema === 'altoContraste' ? 'claro' : 'altoContraste')
+          }
+          style={styles.btnSecondary}
+          aria-pressed={modoTema === 'altoContraste'}
+        >
+          ◑ Alto Contraste
+        </button>
+
+        <button
+          type="button"
+          onClick={alternarVLibras}
+          style={styles.btnSecondary}
+          title="Abrir ou fechar tradutor em Libras"
+        >
+          🤟 Libras
         </button>
       </div>
 
@@ -266,7 +348,6 @@ export default function App() {
         onToggleDadoReal={() => setMostrarDadoReal(!mostrarDadoReal)}
         onAplicarEfeito={aplicarEfeitoCarta}
       />
-
       {fase === 'FIM' && vencedor && (
         <EndScreen
           styles={styles}

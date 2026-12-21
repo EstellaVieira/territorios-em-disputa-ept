@@ -39,10 +39,40 @@ const temas = {
     btnSecFundo: '#334155',
     btnSecTexto: '#e2e8f0',
   },
+  altoContraste: {
+    bodyFundo: '#000000',
+    containerTexto: '#ffffff',
+    headerBorda: '#facc15',
+    titleCor: '#facc15',
+    subtitleCor: '#ffffff',
+    cardFundo: '#000000',
+    textMutedCor: '#ffffff',
+    labelCor: '#facc15',
+    inputBorda: '#facc15',
+    inputFundo: '#000000',
+    btnActionFundo: '#facc15',
+    btnActionTexto: '#000000',
+    effectBoxFundo: '#000000',
+    realDataFundo: '#000000',
+    realDataTexto: '#facc15',
+    debriefingFundo: '#000000',
+    btnSecFundo: '#000000',
+    btnSecTexto: '#facc15',
+  },
 };
 
-export const getStyles = (darkMode = false) => {
-  const cor = darkMode ? temas.escuro : temas.claro;
+export const getStyles = (modoTema = 'claro', escalaFonte = 100) => {
+  // Aceita tanto booleano (true/false) quanto texto ('claro', 'escuro', 'altoContraste')
+  const chaveTema =
+    typeof modoTema === 'boolean'
+      ? modoTema
+        ? 'escuro'
+        : 'claro'
+      : modoTema;
+
+  const cor = temas[chaveTema] || temas.claro;
+  const ehAltoContraste = chaveTema === 'altoContraste';
+  const bordaContraste = ehAltoContraste ? '2px solid #facc15' : undefined;
 
   return {
     container: {
@@ -51,240 +81,172 @@ export const getStyles = (darkMode = false) => {
       width: '100%',
       boxSizing: 'border-box',
       margin: '0 auto',
-      padding: '12px', 
+      padding: '12px',
       color: cor.containerTexto,
+      fontSize: `${escalaFonte}%`,
       transition: 'color 0.3s ease',
     },
-
     header: {
       textAlign: 'center',
-      marginBottom: '24px',
+      marginBottom: '20px',
       borderBottom: `2px solid ${cor.headerBorda}`,
-      paddingBottom: '12px',
+      paddingBottom: '10px',
     },
-
     title: {
       margin: 0,
       color: cor.titleCor,
-      fontSize: '1.6rem',
+      fontSize: '1.8rem',
     },
-
     subtitle: {
       margin: '4px 0 0',
       color: cor.subtitleCor,
+      fontSize: '0.95rem',
     },
-
     card: {
       background: cor.cardFundo,
-      padding: '16px', 
+      padding: '16px',
       borderRadius: '12px',
+      border: bordaContraste || 'none',
       boxShadow: '0 4px 12px rgba(0,0,0,0.08)',
       transition: 'background 0.3s ease',
     },
-
     textMuted: {
       color: cor.textMutedCor,
-      marginBottom: '16px',
       lineHeight: '1.5',
     },
-
     gridInputs: {
       display: 'grid',
       gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))',
       gap: '12px',
-      marginBottom: '20px',
+      margin: '20px 0',
     },
-
     inputGroup: {
       display: 'flex',
       flexDirection: 'column',
+      gap: '4px',
     },
-
     label: {
       fontSize: '0.85rem',
       fontWeight: 'bold',
-      marginBottom: '4px',
       color: cor.labelCor,
     },
-
     input: {
-      padding: '8px 12px',
+      padding: '10px',
       borderRadius: '6px',
       border: `1px solid ${cor.inputBorda}`,
-      background: cor.inputFundo,
+      backgroundColor: cor.inputFundo,
       color: cor.containerTexto,
       fontSize: '1rem',
     },
-
     btnPrimary: {
-      background: '#15803d',
-      color: '#fff',
-      border: 'none',
-      padding: '12px 20px',
+      backgroundColor: ehAltoContraste ? '#facc15' : '#16a34a',
+      color: ehAltoContraste ? '#000000' : '#ffffff',
+      border: bordaContraste || 'none',
+      padding: '12px 24px',
+      marginTop: '20px',
       borderRadius: '8px',
       fontSize: '1rem',
       fontWeight: 'bold',
       cursor: 'pointer',
     },
-
-    btnAction: {
-      whiteSpace: 'nowrap',
-      background: cor.btnActionFundo,
-      color: cor.btnActionTexto,
-      border: 'none',
-      padding: '10px 16px',
-      borderRadius: '8px',
-      fontSize: '0.9rem',
-      fontWeight: 'bold',
-      cursor: 'pointer',
-    },
-
     turnBar: {
       display: 'flex',
-      flexWrap: 'wrap', 
+      flexWrap: 'wrap',
       justifyContent: 'space-between',
       alignItems: 'center',
       background: cor.cardFundo,
+      border: bordaContraste || 'none',
       padding: '12px 14px',
       borderRadius: '10px',
       marginBottom: '16px',
       boxShadow: '0 2px 8px rgba(0,0,0,0.06)',
       gap: '10px',
     },
-
     badgeTurn: {
-      background: '#dcfce7',
-      color: '#166534',
-      padding: '4px 8px',
-      borderRadius: '4px',
       fontSize: '0.85rem',
-      fontWeight: 'bold',
+      color: cor.subtitleCor,
     },
-
     territoryTag: {
-      whiteSpace: 'nowrap',
-      marginLeft: '6px',
-      padding: '4px 8px',
+      padding: '3px 8px',
       borderRadius: '12px',
-      fontSize: '0.78rem',
+      fontSize: '0.8rem',
       fontWeight: 'bold',
     },
-
-    board: {
-      display: 'flex',
-      flexDirection: 'column',
-      gap: '12px',
-    },
-
-    trackRow: {
-      padding: '14px',
+    btnAction: {
+      backgroundColor: cor.btnActionFundo,
+      color: cor.btnActionTexto,
+      border: bordaContraste || 'none',
+      padding: '10px 18px',
       borderRadius: '8px',
-      boxShadow: '0 2px 6px rgba(0,0,0,0.05)',
-      transition: 'all 0.3s',
-    },
-
-    playerInfo: {
-      display: 'flex',
-      justifyContent: 'space-between',
-      marginBottom: '8px',
-    },
-
-    cellsContainer: {
-      display: 'flex',
-      gap: '4px',
-      overflowX: 'auto',
-    },
-
-    cell: {
-      flex: 1,
-      minWidth: '32px',
-      height: '36px',
-      display: 'flex',
-      alignItems: 'center',
-      justifyContent: 'center',
-      borderRadius: '6px',
-      border: `2px solid ${cor.inputBorda}`,
-      fontSize: '0.85rem',
       fontWeight: 'bold',
+      cursor: 'pointer',
     },
-
     modalOverlay: {
       position: 'fixed',
-      top: 0,
-      left: 0,
-      right: 0,
-      bottom: 0,
-      backgroundColor: 'rgba(15, 23, 42, 0.7)',
+      inset: 0,
+      backgroundColor: 'rgba(15, 23, 42, 0.75)',
       display: 'flex',
       alignItems: 'center',
       justifyContent: 'center',
       padding: '16px',
-      zIndex: 100,
+      zIndex: 50,
     },
-
     modal: {
       background: cor.cardFundo,
       color: cor.containerTexto,
+      border: bordaContraste || 'none',
       maxWidth: '480px',
       width: '100%',
       maxHeight: '88vh',
-      overflowY: 'auto',  
+      overflowY: 'auto',
       boxSizing: 'border-box',
       padding: '20px',
       borderRadius: '12px',
       boxShadow: '0 10px 25px rgba(0,0,0,0.2)',
     },
-
-
     effectBox: {
-      background: cor.effectBoxFundo,
+      backgroundColor: cor.effectBoxFundo,
+      border: bordaContraste || `1px solid ${cor.headerBorda}`,
       padding: '12px',
       borderRadius: '8px',
-      border: `1px solid ${cor.headerBorda}`,
-      marginTop: '12px',
+      marginTop: '14px',
     },
-
     btnLink: {
       background: 'none',
       border: 'none',
-      color: '#2563eb',
-      textDecoration: 'underline',
+      color: ehAltoContraste ? '#facc15' : '#2563eb',
+      fontWeight: 'bold',
       cursor: 'pointer',
       padding: 0,
-      fontSize: '0.9rem',
-      fontWeight: 'bold',
+      textDecoration: 'underline',
     },
-
     realDataBox: {
-      marginTop: '8px',
-      padding: '10px',
-      background: cor.realDataFundo,
-      borderLeft: '4px solid #2563eb',
-      fontSize: '0.88rem',
+      backgroundColor: cor.realDataFundo,
       color: cor.realDataTexto,
-      borderRadius: '4px',
+      border: bordaContraste || 'none',
+      padding: '10px',
+      borderRadius: '6px',
+      fontSize: '0.9rem',
+      marginTop: '8px',
     },
-
     debriefingBox: {
-      background: cor.debriefingFundo,
+      backgroundColor: cor.debriefingFundo,
+      border: bordaContraste || '1px solid #bbf7d0',
       padding: '16px',
       borderRadius: '8px',
-      borderLeft: '4px solid #16a34a',
-      margin: '16px 0',
+      marginTop: '20px',
     },
-
     btnSecondary: {
-      whiteSpace: 'nowrap',
-      background: cor.btnSecFundo,
+      backgroundColor: cor.btnSecFundo,
       color: cor.btnSecTexto,
-      border: `1px solid ${cor.inputBorda}`,
-      padding: '10px 14px',
+      border: bordaContraste || `1px solid ${cor.inputBorda}`,
+      padding: '8px 14px',
       borderRadius: '8px',
-      fontSize: '0.88rem',
+      fontSize: '0.85rem',
       fontWeight: 'bold',
       cursor: 'pointer',
     },
   };
 };
 
-export const styles = getStyles(false);
+export const styles = getStyles('claro', 100);
