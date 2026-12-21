@@ -3,244 +3,244 @@
     "id": 1,
     "territorio": "nobre",
     "tipo": "avanco",
-    "titulo": "Mobilidade e Acesso ao Ensino",
-    "descricao": "O transporte público eficiente e vias bem estruturadas garantiram sua chegada pontual às aulas técnicas sem imprevistos.",
+    "titulo": "Mobilidade e Acesso ao Campus",
+    "descricao": "O transporte coletivo regular e as vias bem conservadas fizeram você chegar pontualmente à aula de campo do curso de Meio Ambiente, sem perder a saída para a coleta de amostras.",
     "efeitoCasas": 1,
     "pularTurnos": 0,
     "jogarNovamente": false,
-    "dadoReal": "Estudantes de áreas centrais gastam até 50% menos tempo no deslocamento diário do que moradores de periferias metropolitanas."
+    "dadoReal": "Tempo e custo de deslocamento pesam mais para quem mora longe e depende de transporte coletivo, o que afeta a frequência e a permanência no curso."
   },
   {
     "id": 2,
     "territorio": "nobre",
     "tipo": "avanco",
-    "titulo": "Pavimentação e Transporte Regular",
-    "descricao": "As ruas do bairro possuem asfaltamento completo e linhas regulares de transporte coletivo até a instituição de ensino.",
+    "titulo": "Pavimentação, Drenagem Viária e Transporte",
+    "descricao": "As ruas do seu bairro são pavimentadas, com bueiros e sarjetas funcionando, e uma linha de ônibus chega perto do instituto. Você chega ao laboratório com tempo de sobra.",
     "efeitoCasas": 2,
     "pularTurnos": 0,
     "jogarNovamente": false,
-    "dadoReal": "O investimento em mobilidade urbana concentra-se historicamente em bairros de maior índice de desenvolvimento humano (IDH)."
+    "dadoReal": "Planejadores urbanos apontam que investimentos em pavimentação, drenagem e transporte tendem a se concentrar em bairros de maior renda. O Estatuto da Cidade (Lei 10.257/2001) prevê que a cidade cumpra sua função social para todos."
   },
   {
     "id": 3,
     "territorio": "nobre",
     "tipo": "avanco",
-    "titulo": "Zoneamento Urbano Seguro",
-    "descricao": "O campus e o bairro situam-se em zona consolidada, livre de riscos geotécnicos ou de deslizamentos.",
+    "titulo": "Plano Diretor e Uso do Solo Adequado",
+    "descricao": "Seu bairro foi ocupado seguindo o zoneamento: terreno estável, sem moradias em Área de Preservação Permanente (APP). Na aula de geoprocessamento, ele aparece como exemplo de área segura no mapa.",
     "efeitoCasas": 2,
     "pularTurnos": 0,
     "jogarNovamente": false,
-    "dadoReal": "O planejamento urbano preventivo protege áreas valorizadas contra desastres socioambientais recorrentes."
+    "dadoReal": "O Plano Diretor é obrigatório para cidades com mais de 20 mil habitantes (Estatuto da Cidade) e deveria orientar a ocupação do solo para evitar áreas de risco."
   },
   {
     "id": 4,
     "territorio": "nobre",
     "tipo": "avanco",
-    "titulo": "Gestão Eficiente de Resíduos Sólidos",
-    "descricao": "A coleta seletiva e regular impede o acúmulo de resíduos e mantém a salubridade urbana.",
+    "titulo": "Coleta Seletiva e Destinação Correta de Resíduos",
+    "descricao": "Seu bairro tem coleta seletiva regular e ecopontos. O projeto de compostagem e reciclagem da sua turma recebe material limpo e bem separado.",
     "efeitoCasas": 2,
     "pularTurnos": 0,
     "jogarNovamente": true,
-    "dadoReal": "Bairros nobres possuem cobertura próxima a 100% na coleta regular e seletiva de resíduos sólidos urbanos."
+    "dadoReal": "A Política Nacional de Resíduos Sólidos (Lei 12.305/2010) prevê coleta seletiva e disposição final ambientalmente adequada, mas a oferta desses serviços varia muito entre bairros e municípios."
   },
   {
     "id": 5,
     "territorio": "nobre",
     "tipo": "avanco",
-    "titulo": "Manutenção Preventiva de Infraestrutura",
-    "descricao": "Fortes chuvas abriram uma cratera na via, mas a prefeitura realizou o reparo técnico na mesma semana.",
+    "titulo": "Manutenção Preventiva e Resposta Rápida",
+    "descricao": "Uma chuva forte abriu uma cratera na sua rua, mas a prefeitura fez o reparo técnico na mesma semana, antes que o acesso ao instituto fosse prejudicado.",
     "efeitoCasas": 2,
     "pularTurnos": 0,
     "jogarNovamente": false,
-    "dadoReal": "O tempo de resposta do poder público para manutenção urbana varia drasticamente conforme o perfil socioeconômico do território."
+    "dadoReal": "Quem define a ordem de prioridade dos reparos urbanos? Em muitas cidades, bairros com mais capacidade de pressão política são atendidos primeiro, e por isso o controle social importa."
   },
   {
     "id": 6,
     "territorio": "nobre",
     "tipo": "avanco",
-    "titulo": "Arborização e Conforto Térmico",
-    "descricao": "O trajeto até o curso técnico é amplamente arborizado, reduzindo ilhas de calor e garantindo bem-estar.",
+    "titulo": "Arborização Urbana e Conforto Térmico",
+    "descricao": "O caminho até o instituto é sombreado por árvores, o que reduz o calor e a poeira. Você chega disposto(a) para a aula prática de campo.",
     "efeitoCasas": 1,
     "pularTurnos": 0,
     "jogarNovamente": true,
-    "dadoReal": "Áreas arborizadas chegam a registrar temperaturas até 4°C menores do que bairros periféricos adensados e sem áreas verdes."
+    "dadoReal": "Uma pesquisa da UFG em Goiânia encontrou diferenças de até 19°C na temperatura de superfície entre bairros, em um mesmo registro de satélite, ligadas à vegetação e à impermeabilização do solo."
   },
   {
     "id": 7,
     "territorio": "nobre",
     "tipo": "avanco",
-    "titulo": "Segurança Hídrica Institucional",
-    "descricao": "A unidade de ensino e a região contam com reservatórios e abastecimento contínuo de água.",
+    "titulo": "Segurança Hídrica no Campus e no Bairro",
+    "descricao": "O instituto e a sua região contam com reservatórios e abastecimento contínuo, e as aulas de análise de água no laboratório acontecem sem nenhuma interrupção.",
     "efeitoCasas": 2,
     "pularTurnos": 0,
     "jogarNovamente": false,
-    "dadoReal": "A continuidade das atividades escolares depende diretamente da regularidade do saneamento básico no território."
+    "dadoReal": "Ter reservatório e abastecimento regular é uma proteção que nem toda escola ou casa possui: a falta de água interrompe aulas, higiene e alimentação escolar."
   },
   {
     "id": 8,
     "territorio": "nobre",
     "tipo": "avanco",
-    "titulo": "Saneamento e Água Tratada 100%",
-    "descricao": "Sua residência dispõe de rede de água tratada e esgotamento sanitário adequado, prevenindo doenças de veiculação hídrica.",
+    "titulo": "Água Tratada e Esgoto Coletado",
+    "descricao": "Sua casa recebe água tratada e é ligada à rede de esgoto, o que reduz o risco de diarreias e hepatite A. Você vê na prática o que estuda em Saneamento Ambiental.",
     "efeitoCasas": 2,
     "pularTurnos": 0,
     "jogarNovamente": false,
-    "dadoReal": "Segundo o Instituto Trata Brasil, o acesso universal à água tratada reduz drasticamente afastamentos por doenças gastrointestinais."
+    "dadoReal": "Cerca de 90 milhões de brasileiros (43,3% da população) não têm coleta de esgoto (Trata Brasil, 2026). O Marco Legal do Saneamento (Lei 14.026/2020) fixa a meta de 99% com água tratada e 90% com coleta e tratamento de esgoto até 2033."
   },
   {
     "id": 9,
     "territorio": "nobre",
     "tipo": "avanco",
     "titulo": "Controle de Vetores e Zoonoses",
-    "descricao": "A ausência de descartes irregulares na região reduz a proliferação de vetores e o risco de leptospirose.",
+    "descricao": "Sem lixo e entulho acumulados por perto, há menos ratos, mosquitos e outros vetores. Você percebe, nas aulas de Saúde Ambiental, que prevenção começa na gestão do território.",
     "efeitoCasas": 2,
     "pularTurnos": 0,
     "jogarNovamente": false,
-    "dadoReal": "Surtos de leptospirose após chuvas concentram-se nas áreas com déficit de drenagem e coleta de lixo."
+    "dadoReal": "A leptospirose é transmitida pela urina de ratos e se espalha principalmente em enchentes, onde há lixo, esgoto e má drenagem, atingindo mais quem vive nesses locais."
   },
   {
     "id": 10,
     "territorio": "nobre",
     "tipo": "avanco",
-    "titulo": "Contenção de Encostas e Drenagem",
-    "descricao": "O relevo plano e obras de contenção eliminam riscos de deslizamentos durante períodos chuvosos.",
+    "titulo": "Contenção de Encostas e Relevo Favorável",
+    "descricao": "Seu bairro fica em terreno plano e conta com obras de contenção e drenagem. Nas chuvas intensas, você não precisa sair de casa às pressas.",
     "efeitoCasas": 2,
     "pularTurnos": 0,
     "jogarNovamente": false,
-    "dadoReal": "A especulação imobiliária empurra populações de baixa renda para encostas íngremes e áreas de preservação permanente."
+    "dadoReal": "O mercado de terras empurra famílias de baixa renda para encostas e margens de rios, áreas de risco e de proteção ambiental (APPs, Código Florestal, Lei 12.651/2012)."
   },
   {
     "id": 11,
     "territorio": "nobre",
     "tipo": "avanco",
-    "titulo": "Sistema de Macrodrenagem Pluvial",
-    "descricao": "As galerias pluviais do bairro suportam chuvas intensas sem gerar alagamentos ou perdas materiais.",
+    "titulo": "Macrodrenagem e Bacia Hidrográfica",
+    "descricao": "As galerias pluviais do seu bairro dão conta de chuvas fortes sem alagar. Você enxerga ali o que estuda sobre bacia hidrográfica e escoamento superficial.",
     "efeitoCasas": 2,
     "pularTurnos": 0,
     "jogarNovamente": false,
-    "dadoReal": "Obras de macrodrenagem são historicamente priorizadas nos eixos comerciais e residenciais de alta renda."
+    "dadoReal": "A impermeabilização do solo aumenta o escoamento superficial, e sem drenagem adequada a chuva vira alagamento. A distribuição das obras de drenagem na cidade não é neutra."
   },
   {
     "id": 12,
     "territorio": "nobre",
     "tipo": "coringa",
     "titulo": "CARTA CORINGA: Crise Econômica e Segregação Espacial",
-    "descricao": "Falência familiar e perda abrupta de renda forçam a mudança para uma região periférica sem infraestrutura. Você agora joga na trilha da Área Periférica!",
+    "descricao": "Uma crise financeira fez sua família perder renda e se mudar para um bairro periférico, longe do campus e sem infraestrutura. Você agora joga na trilha da Área Periférica!",
     "efeitoCasas": 0,
     "pularTurnos": 0,
     "jogarNovamente": false,
     "mudarTerritorio": "periferica",
-    "dadoReal": "A dinâmica imobiliária expulsa famílias que perdem poder aquisitivo para zonas ambientalmente vulneráveis."
+    "dadoReal": "O mercado de terras tende a empurrar quem perde renda para áreas mais baratas, que muitas vezes são as mais expostas a riscos ambientais e as menos atendidas por infraestrutura."
   },
   {
     "id": 13,
     "territorio": "periferica",
     "tipo": "consequencia",
-    "titulo": "Proliferação de Animais Peçonhentos",
-    "descricao": "A falta de coleta regular de lixo atraiu animais peçonhentos e você sofreu um acidente doméstico. Fique 1 rodada sem jogar.",
+    "titulo": "Animais Peçonhentos e Lixo Acumulado",
+    "descricao": "Sem coleta regular, o lixo acumulado perto de casa atraiu escorpiões e ratos, e você sofreu um acidente. Fique 1 rodada sem jogar.",
     "efeitoCasas": 0,
     "pularTurnos": 1,
     "jogarNovamente": false,
-    "dadoReal": "O acúmulo de resíduos sólidos em áreas periféricas aumenta a incidência de acidentes com escorpiões e roedores."
+    "dadoReal": "O acúmulo de lixo e entulho favorece escorpiões e roedores. O escorpionismo é um problema de saúde pública no Brasil, ligado a ambientes urbanos com resíduos acumulados."
   },
   {
     "id": 14,
     "territorio": "periferica",
     "tipo": "avanco",
-    "titulo": "Ingresso na Educação Profissional",
-    "descricao": "Início do semestre letivo: você conquistou sua vaga no curso técnico e inicia sua jornada formativa!",
+    "titulo": "Ingresso no Curso Técnico em Meio Ambiente",
+    "descricao": "Você conquistou sua vaga no Ifes e começou o curso técnico em Meio Ambiente integrado ao ensino médio. Agora você tem ferramentas para ler e transformar o seu território!",
     "efeitoCasas": 2,
     "pularTurnos": 0,
     "jogarNovamente": false,
-    "dadoReal": "A Educação Profissional e Tecnológica (EPT) é um instrumento estratégico de emancipação social e leitura crítica do território."
+    "dadoReal": "A Lei de Cotas (Lei 12.711/2012, atualizada em 2023) reserva vagas nas instituições federais, inclusive no ensino técnico de nível médio, para estudantes de escola pública, com subcotas por renda e por cor ou raça."
   },
   {
     "id": 15,
     "territorio": "periferica",
     "tipo": "coringa",
     "titulo": "CARTA CORINGA: Ascensão Socioeconômica e Mobilidade",
-    "descricao": "Um ganho financeiro inesperado permitiu a mudança da família para um bairro com infraestrutura completa. Você agora joga na trilha da Área Nobre!",
+    "descricao": "Um ganho financeiro inesperado permitiu que sua família se mudasse para um bairro com infraestrutura completa, perto do campus. Você agora joga na trilha da Área Nobre!",
     "efeitoCasas": 0,
     "pularTurnos": 0,
     "jogarNovamente": false,
     "mudarTerritorio": "nobre",
-    "dadoReal": "No Brasil, a mobilidade social individual é rara e evidencia como o acesso a direitos ambientais depende do poder aquisitivo."
+    "dadoReal": "No Brasil, a ascensão social é lenta e difícil. Para a justiça ambiental, viver em um ambiente saudável é um direito de todos, e não um privilégio de quem pode pagar."
   },
   {
     "id": 16,
     "territorio": "periferica",
     "tipo": "consequencia",
-    "titulo": "Deslizamento de Encosta na Via Principal",
-    "descricao": "Fortes chuvas provocaram queda de barreira na única via de acesso ao transporte público e à escola. Fique 1 rodada sem jogar.",
+    "titulo": "Deslizamento na Via de Acesso",
+    "descricao": "Fortes chuvas derrubaram parte de uma encosta na única via que liga seu bairro ao ponto de ônibus e ao instituto. Fique 1 rodada sem jogar.",
     "efeitoCasas": 0,
     "pularTurnos": 1,
     "jogarNovamente": false,
-    "dadoReal": "Populações negras e periféricas representam a maioria das vítimas de deslizamentos em áreas urbanas brasileiras."
+    "dadoReal": "IBGE e Cemaden estimaram 8,3 milhões de pessoas em áreas de risco de inundação e deslizamento em 872 municípios monitorados (dados de 2010). Análises que cruzam essas áreas com cor ou raça apontam maior presença de população negra e indígena nesses municípios."
   },
   {
     "id": 17,
     "territorio": "periferica",
     "tipo": "consequencia",
-    "titulo": "Ilha de Calor e Poluição Atmosférica",
-    "descricao": "O trajeto sem arborização e próximo a emissões industriais causou exaustão térmica e mal-estar. Fique 1 rodada sem jogar.",
+    "titulo": "Ilha de Calor e Poluição do Ar",
+    "descricao": "O trajeto até o ponto de ônibus tem pouca sombra, muito asfalto e passa ao lado de uma indústria. O calor e a fumaça causaram mal-estar. Fique 1 rodada sem jogar.",
     "efeitoCasas": 0,
     "pularTurnos": 1,
     "jogarNovamente": false,
-    "dadoReal": "O conceito de Racismo Ambiental explica a exposição desproporcional de comunidades periféricas a poluentes e extremos climáticos."
+    "dadoReal": "Estudos em cidades brasileiras, como Cuiabá e Natal, associam temperaturas mais altas a bairros periféricos e com maior proporção de população negra."
   },
   {
     "id": 18,
     "territorio": "periferica",
     "tipo": "consequencia",
-    "titulo": "Desabastecimento Hídrico na Escola",
-    "descricao": "Mais uma vez faltou água na rede pública da região e as aulas práticas foram suspensas.",
+    "titulo": "Falta de Água na Escola e na Comunidade",
+    "descricao": "A rede de água falhou mais uma vez na sua região, e a aula prática de análise de água foi cancelada por falta de abastecimento.",
     "efeitoCasas": -1,
     "pularTurnos": 0,
     "jogarNovamente": false,
-    "dadoReal": "A intermitência no abastecimento de água compromete o calendário escolar e o direito à educação nas periferias."
+    "dadoReal": "Mais de 30 milhões de brasileiros ainda não têm acesso à água potável (Trata Brasil, 2026). A intermitência no abastecimento compromete aulas, higiene e saúde."
   },
   {
     "id": 19,
     "territorio": "periferica",
     "tipo": "consequencia",
     "titulo": "Contaminação por Água Imprópria",
-    "descricao": "O contato com água contaminada durante o deslocamento causou infecção gastrointestinal. Fique 2 rodadas sem jogar.",
+    "descricao": "No caminho para a aula, você teve contato com água de enxurrada misturada com esgoto e contraiu uma infecção gastrointestinal. Fique 2 rodadas sem jogar.",
     "efeitoCasas": 0,
     "pularTurnos": 2,
     "jogarNovamente": false,
-    "dadoReal": "Doenças de veiculação hídrica são uma das principais causas de afastamento escolar e laboral em áreas sem saneamento."
+    "dadoReal": "Diarreias, hepatite A e leptospirose estão entre as doenças de veiculação hídrica associadas à falta de saneamento, e causam internações e faltas à escola e ao trabalho (Trata Brasil)."
   },
   {
     "id": 20,
     "territorio": "periferica",
     "tipo": "avanco",
     "titulo": "Mobilização Comunitária e Controle Social",
-    "descricao": "A organização dos moradores pressionou o poder público e garantiu a remoção de um lixão irregular próximo à escola.",
+    "descricao": "Moradores se organizaram, com apoio de estudantes do curso de Meio Ambiente que mapearam os pontos de descarte irregular, e pressionaram a prefeitura a remover um lixão perto da escola.",
     "efeitoCasas": 1,
     "pularTurnos": 0,
     "jogarNovamente": false,
-    "dadoReal": "A participação popular e os movimentos de justiça ambiental são fundamentais para conquistar políticas públicas nos territórios."
+    "dadoReal": "A Política Nacional de Resíduos Sólidos (Lei 12.305/2010) previa o fim dos lixões, e o Marco do Saneamento (Lei 14.026/2020) estendeu os prazos. Participação social e fiscalização são essenciais para que a lei saia do papel."
   },
   {
     "id": 21,
     "territorio": "periferica",
     "tipo": "consequencia",
     "titulo": "Esgoto a Céu Aberto e Leptospirose",
-    "descricao": "O valão a céu aberto na comunidade favoreceu a contaminação e você contraiu leptospirose.",
+    "descricao": "O valão aberto perto da sua casa transborda a cada chuva, e você contraiu leptospirose, o que atrapalhou sua rotina de estudos.",
     "efeitoCasas": -1,
     "pularTurnos": 0,
     "jogarNovamente": false,
-    "dadoReal": "Victor de Jesus (2020) aponta como a precarização do saneamento básico no Brasil reflete o racismo institucional."
+    "dadoReal": "Victor de Jesus (2020) analisa como a precarização do saneamento básico no Brasil expressa racismo institucional nas políticas públicas."
   },
   {
     "id": 22,
     "territorio": "periferica",
     "tipo": "consequencia",
     "titulo": "Interdição pela Defesa Civil",
-    "descricao": "Após chuvas intensas, a Defesa Civil interditou sua rua por risco iminente de desabamento. Fique 1 rodada sem jogar.",
+    "descricao": "Após dias de chuva forte, a Defesa Civil interditou sua rua por risco de desabamento. Fique 1 rodada sem jogar.",
     "efeitoCasas": 0,
     "pularTurnos": 1,
     "jogarNovamente": false,
-    "dadoReal": "A ausência de políticas habitacionais seguras obriga famílias trabalhadoras a ocuparem áreas de risco geotécnico."
+    "dadoReal": "A Política Nacional de Proteção e Defesa Civil (Lei 12.608/2012) prevê o mapeamento de áreas de risco e a prevenção de desastres. Sem política habitacional segura, famílias de baixa renda acabam ocupando áreas de risco."
   }
 ]
