@@ -73,7 +73,7 @@ export function EndScreen({
           fontSize: '1.15rem',
         }}
       >
-        📊 Relatório de Desigualdade na Partida
+        📊 Relatório de Desigualdade e Desempenho Técnico
       </h3>
 
       <div
@@ -86,6 +86,9 @@ export function EndScreen({
       >
         {ranking.map((j, index) => {
           const isNobre = j.territorio === 'nobre';
+          const totalRespondidas =
+            (j.acertosTecnicos || 0) + (j.errosTecnicos || 0);
+
           return (
             <div
               key={j.id}
@@ -99,7 +102,7 @@ export function EndScreen({
                 padding: '12px 14px',
                 display: 'flex',
                 flexDirection: 'column',
-                gap: '6px',
+                gap: '8px',
               }}
             >
               <div
@@ -135,12 +138,20 @@ export function EndScreen({
                 style={{
                   display: 'flex',
                   justifyContent: 'space-between',
-                  fontSize: '0.88rem',
+                  flexWrap: 'wrap',
+                  gap: '6px',
+                  fontSize: '0.85rem',
                   color: darkMode ? '#94a3b8' : '#475569',
                 }}
               >
                 <span>
                   Avanço: <strong>Casa {j.posicao}</strong>
+                </span>
+                <span>
+                  Acertos Técnicos:{' '}
+                  <strong style={{ color: darkMode ? '#4ade80' : '#15803d' }}>
+                    {j.acertosTecnicos || 0}/{totalRespondidas}
+                  </strong>
                 </span>
                 <span>
                   Bloqueios:{' '}
@@ -164,7 +175,7 @@ export function EndScreen({
             fontSize: '1.05rem',
           }}
         >
-          💡 Perguntas para Debate em Sala (Guia do Professor EPT):
+          💡 Perguntas para Debate em Sala (Guia do Professor EPT - IFES):
         </h4>
         <ol
           style={{
@@ -175,16 +186,19 @@ export function EndScreen({
           }}
         >
           <li style={{ marginBottom: '8px' }}>
-            Quais grupos tiveram mais facilidade para chegar ao final e por quê?
+            Compare a coluna de <strong>Acertos Técnicos</strong> com a posição
+            final: por que equipes da Área Periférica que acertaram várias
+            decisões técnicas ainda enfrentaram mais bloqueios e atrasos?
           </li>
           <li style={{ marginBottom: '8px' }}>
-            Como a atuação de futuros técnicos (Edificações, Meio Ambiente,
-            Saneamento, Informática) pode reduzir ou agravar as barreiras
-            enfrentadas pela Área Periférica?
+            Como a atuação do(a) Técnico(a) em Meio Ambiente pode mitigar riscos
+            em áreas vulneráveis, e quais são os limites da técnica quando
+            faltam políticas públicas estruturais?
           </li>
           <li>
-            Qual foi o papel das Cartas Coringas (políticas públicas) na mudança
-            de trajetória dos participantes?
+            Qual foi o papel das Cartas Coringas (mobilidade territorial) na
+            compreensão de que o acesso a direitos ambientais ainda é
+            condicionado pela desigualdade socioeconômica?
           </li>
         </ol>
       </div>

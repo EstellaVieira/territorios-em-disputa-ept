@@ -3,244 +3,464 @@
     "id": 1,
     "territorio": "nobre",
     "tipo": "avanco",
-    "titulo": "Mobilidade e Acesso ao Campus",
-    "descricao": "O transporte coletivo regular e as vias bem conservadas fizeram você chegar pontualmente à aula de campo do curso de Meio Ambiente, sem perder a saída para a coleta de amostras.",
+    "titulo": "Mobilidade e Acesso ao Ensino",
+    "descricao": "O transporte público eficiente e vias bem estruturadas garantiram sua chegada pontual às aulas técnicas sem imprevistos.",
     "efeitoCasas": 1,
     "pularTurnos": 0,
     "jogarNovamente": false,
-    "dadoReal": "Tempo e custo de deslocamento pesam mais para quem mora longe e depende de transporte coletivo, o que afeta a frequência e a permanência no curso."
+    "dadoReal": "Estudantes de áreas centrais gastam até 50% menos tempo no deslocamento diário do que moradores de periferias metropolitanas.",
+    "pergunta": {
+      "enunciado": "Na gestão ambiental urbana, qual é o principal benefício ambiental da priorização do transporte coletivo sobre o transporte individual motorizado?",
+      "opcoes": [
+        "Aumento da impermeabilização do solo devido à ampliação de estacionamentos.",
+        "Redução das emissões per capita de gases de efeito estufa (GEE) e material particulado.",
+        "Eliminação completa da necessidade de licenciamento ambiental para obras viárias."
+      ],
+      "respostaCorreta": 1,
+      "explicacao": "O transporte coletivo reduz o número de veículos em circulação por passageiro transportado, diminuindo emissões de CO₂, NOx e material particulado."
+    }
   },
   {
     "id": 2,
     "territorio": "nobre",
     "tipo": "avanco",
-    "titulo": "Pavimentação, Drenagem Viária e Transporte",
-    "descricao": "As ruas do seu bairro são pavimentadas, com bueiros e sarjetas funcionando, e uma linha de ônibus chega perto do instituto. Você chega ao laboratório com tempo de sobra.",
+    "titulo": "Pavimentação e Transporte Regular",
+    "descricao": "As ruas do bairro possuem asfaltamento completo e linhas regulares de transporte coletivo até a instituição de ensino.",
     "efeitoCasas": 2,
     "pularTurnos": 0,
     "jogarNovamente": false,
-    "dadoReal": "Planejadores urbanos apontam que investimentos em pavimentação, drenagem e transporte tendem a se concentrar em bairros de maior renda. O Estatuto da Cidade (Lei 10.257/2001) prevê que a cidade cumpra sua função social para todos."
+    "dadoReal": "O investimento em mobilidade urbana concentra-se historicamente em bairros de maior índice de desenvolvimento humano (IDH).",
+    "pergunta": {
+      "enunciado": "Qual técnica de pavimentação urbana auxilia na recarga do lençol freático e reduz o escoamento superficial em vias pavimentadas?",
+      "opcoes": [
+        "Asfalto convencional impermeável sem sarjetas.",
+        "Compactação extrema do subleito com argila selante.",
+        "Pavimento permeável (blocos intertravados drenantes ou concreto poroso)."
+      ],
+      "respostaCorreta": 2,
+      "explicacao": "Pavimentos permeáveis permitem a infiltração da água da chuva no solo, amortecendo picos de cheia e favorecendo a recarga hídrica."
+    }
   },
   {
     "id": 3,
     "territorio": "nobre",
     "tipo": "avanco",
-    "titulo": "Plano Diretor e Uso do Solo Adequado",
-    "descricao": "Seu bairro foi ocupado seguindo o zoneamento: terreno estável, sem moradias em Área de Preservação Permanente (APP). Na aula de geoprocessamento, ele aparece como exemplo de área segura no mapa.",
+    "titulo": "Zoneamento Urbano Seguro",
+    "descricao": "O campus e o bairro situam-se em zona consolidada, livre de riscos geotécnicos ou de deslizamentos.",
     "efeitoCasas": 2,
     "pularTurnos": 0,
     "jogarNovamente": false,
-    "dadoReal": "O Plano Diretor é obrigatório para cidades com mais de 20 mil habitantes (Estatuto da Cidade) e deveria orientar a ocupação do solo para evitar áreas de risco."
+    "dadoReal": "O planejamento urbano preventivo protege áreas valorizadas contra desastres socioambientais recorrentes.",
+    "pergunta": {
+      "enunciado": "De acordo com o Estatuto da Cidade (Lei nº 10.257/2001), qual é o instrumento básico da política de desenvolvimento e ordenamento territorial urbano?",
+      "opcoes": [
+        "O Plano Diretor Municipal.",
+        "O Cadastro Ambiental Rural (CAR) individual.",
+        "O Relatório de Impacto de Vizinhança (RIV) isolado."
+      ],
+      "respostaCorreta": 0,
+      "explicacao": "O Plano Diretor define o zoneamento urbano, orientando áreas próprias para ocupação e restringindo edificações em zonas de risco ou preservação."
+    }
   },
   {
     "id": 4,
     "territorio": "nobre",
     "tipo": "avanco",
-    "titulo": "Coleta Seletiva e Destinação Correta de Resíduos",
-    "descricao": "Seu bairro tem coleta seletiva regular e ecopontos. O projeto de compostagem e reciclagem da sua turma recebe material limpo e bem separado.",
+    "titulo": "Gestão Eficiente de Resíduos Sólidos",
+    "descricao": "A coleta seletiva e regular impede o acúmulo de resíduos e mantém a salubridade urbana.",
     "efeitoCasas": 2,
     "pularTurnos": 0,
     "jogarNovamente": true,
-    "dadoReal": "A Política Nacional de Resíduos Sólidos (Lei 12.305/2010) prevê coleta seletiva e disposição final ambientalmente adequada, mas a oferta desses serviços varia muito entre bairros e municípios."
+    "dadoReal": "Bairros nobres possuem cobertura próxima a 100% na coleta regular e seletiva de resíduos sólidos urbanos.",
+    "pergunta": {
+      "enunciado": "Segundo a Política Nacional de Resíduos Sólidos (Lei nº 12.305/2010), qual é a ordem correta de prioridade na gestão de resíduos?",
+      "opcoes": [
+        "Reciclagem, reutilização, não geração e disposição final.",
+        "Não geração, redução, reutilização, reciclagem, tratamento e disposição final ambientalmente adequada.",
+        "Incineração, aterro controlado, coleta seletiva e compostagem."
+      ],
+      "respostaCorreta": 1,
+      "explicacao": "A PNRS estabelece a hierarquia iniciando pela não geração e redução na fonte antes de partir para reutilização, reciclagem e disposição final apenas de rejeitos."
+    }
   },
   {
     "id": 5,
     "territorio": "nobre",
     "tipo": "avanco",
-    "titulo": "Manutenção Preventiva e Resposta Rápida",
-    "descricao": "Uma chuva forte abriu uma cratera na sua rua, mas a prefeitura fez o reparo técnico na mesma semana, antes que o acesso ao instituto fosse prejudicado.",
+    "titulo": "Manutenção Preventiva de Infraestrutura",
+    "descricao": "Fortes chuvas abriram uma cratera na via, mas a prefeitura realizou o reparo técnico na mesma semana.",
     "efeitoCasas": 2,
     "pularTurnos": 0,
     "jogarNovamente": false,
-    "dadoReal": "Quem define a ordem de prioridade dos reparos urbanos? Em muitas cidades, bairros com mais capacidade de pressão política são atendidos primeiro, e por isso o controle social importa."
+    "dadoReal": "O tempo de resposta do poder público para manutenção urbana varia drasticamente conforme o perfil socioeconômico do território.",
+    "pergunta": {
+      "enunciado": "Qual processo erosivo urbano é caracterizado por escavações profundas causadas pela concentração do escoamento superficial e afloramento do lençol freático?",
+      "opcoes": [
+        "Assoreamento laminar leve.",
+        "Intemperismo químico superficial.",
+        "Voçoroca."
+      ],
+      "respostaCorreta": 2,
+      "explicacao": "A voçoroca é o estágio mais avançado e destrutivo da erosão hídrica, exigindo obras complexas de drenagem e estabilização geotécnica."
+    }
   },
   {
     "id": 6,
     "territorio": "nobre",
     "tipo": "avanco",
-    "titulo": "Arborização Urbana e Conforto Térmico",
-    "descricao": "O caminho até o instituto é sombreado por árvores, o que reduz o calor e a poeira. Você chega disposto(a) para a aula prática de campo.",
+    "titulo": "Arborização e Conforto Térmico",
+    "descricao": "O trajeto até o curso técnico é amplamente arborizado, reduzindo ilhas de calor e garantindo bem-estar.",
     "efeitoCasas": 1,
     "pularTurnos": 0,
     "jogarNovamente": true,
-    "dadoReal": "Uma pesquisa da UFG em Goiânia encontrou diferenças de até 19°C na temperatura de superfície entre bairros, em um mesmo registro de satélite, ligadas à vegetação e à impermeabilização do solo."
+    "dadoReal": "Áreas arborizadas chegam a registrar temperaturas até 4°C menores do que bairros periféricos adensados e sem áreas verdes.",
+    "pergunta": {
+      "enunciado": "Por qual processo fisiológico as árvores urbanas contribuem diretamente para o resfriamento do microclima local além do sombreamento?",
+      "opcoes": [
+        "Evapotranspiração.",
+        "Eutrofização.",
+        "Lixiviação radicular."
+      ],
+      "respostaCorreta": 0,
+      "explicacao": "Através da evapotranspiração, as árvores liberam vapor d'água para a atmosfera, absorvendo calor latente e amenizando a temperatura do ar."
+    }
   },
   {
     "id": 7,
     "territorio": "nobre",
     "tipo": "avanco",
-    "titulo": "Segurança Hídrica no Campus e no Bairro",
-    "descricao": "O instituto e a sua região contam com reservatórios e abastecimento contínuo, e as aulas de análise de água no laboratório acontecem sem nenhuma interrupção.",
+    "titulo": "Segurança Hídrica Institucional",
+    "descricao": "A unidade de ensino e a região contam com reservatórios e abastecimento contínuo de água.",
     "efeitoCasas": 2,
     "pularTurnos": 0,
     "jogarNovamente": false,
-    "dadoReal": "Ter reservatório e abastecimento regular é uma proteção que nem toda escola ou casa possui: a falta de água interrompe aulas, higiene e alimentação escolar."
+    "dadoReal": "A continuidade das atividades escolares depende diretamente da regularidade do saneamento básico no território.",
+    "pergunta": {
+      "enunciado": "Qual sistema complementar pode ser implantado em escolas e campi técnicos para reduzir o consumo de água potável em descargas e irrigação?",
+      "opcoes": [
+        "Captação direta de esgoto sanitário bruto sem tratamento.",
+        "Captação e aproveitamento de água pluvial com filtração primária e reservação.",
+        "Desvio de cursos d'água naturais sem outorga."
+      ],
+      "respostaCorreta": 1,
+      "explicacao": "O aproveitamento de água da chuva (normatizado pela ABNT NBR 15527) reduz a demanda sobre a rede pública para usos não potáveis."
+    }
   },
   {
     "id": 8,
     "territorio": "nobre",
     "tipo": "avanco",
-    "titulo": "Água Tratada e Esgoto Coletado",
-    "descricao": "Sua casa recebe água tratada e é ligada à rede de esgoto, o que reduz o risco de diarreias e hepatite A. Você vê na prática o que estuda em Saneamento Ambiental.",
+    "titulo": "Saneamento e Água Tratada 100%",
+    "descricao": "Sua residência dispõe de rede de água tratada e esgotamento sanitário adequado, prevenindo doenças de veiculação hídrica.",
     "efeitoCasas": 2,
     "pularTurnos": 0,
     "jogarNovamente": false,
-    "dadoReal": "Cerca de 90 milhões de brasileiros (43,3% da população) não têm coleta de esgoto (Trata Brasil, 2026). O Marco Legal do Saneamento (Lei 14.026/2020) fixa a meta de 99% com água tratada e 90% com coleta e tratamento de esgoto até 2033."
+    "dadoReal": "Segundo o Instituto Trata Brasil, o acesso universal à água tratada reduz drasticamente afastamentos por doenças gastrointestinais.",
+    "pergunta": {
+      "enunciado": "Em uma Estação de Tratamento de Água (ETA) convencional, qual é a sequência correta das etapas físico-químicas antes da desinfecção?",
+      "opcoes": [
+        "Filtração, decantação, floculação e coagulação.",
+        "Cloração, fluoretação, gradeamento e decantação.",
+        "Coagulação, floculação, decantação e filtração."
+      ],
+      "respostaCorreta": 2,
+      "explicacao": "Primeiro desestabiliza-se as partículas (coagulação), aglutina-se em flocos (floculação), sedimenta-se por gravidade (decantação) e retém-se os sólidos finos (filtração)."
+    }
   },
   {
     "id": 9,
     "territorio": "nobre",
     "tipo": "avanco",
     "titulo": "Controle de Vetores e Zoonoses",
-    "descricao": "Sem lixo e entulho acumulados por perto, há menos ratos, mosquitos e outros vetores. Você percebe, nas aulas de Saúde Ambiental, que prevenção começa na gestão do território.",
+    "descricao": "A ausência de descartes irregulares na região reduz a proliferação de vetores e o risco de leptospirose.",
     "efeitoCasas": 2,
     "pularTurnos": 0,
     "jogarNovamente": false,
-    "dadoReal": "A leptospirose é transmitida pela urina de ratos e se espalha principalmente em enchentes, onde há lixo, esgoto e má drenagem, atingindo mais quem vive nesses locais."
+    "dadoReal": "Surtos de leptospirose após chuvas concentram-se nas áreas com déficit de drenagem e coleta de lixo.",
+    "pergunta": {
+      "enunciado": "Qual indicador biológico é universalmente utilizado em análises laboratoriais de qualidade da água para indicar contaminação fecal recente?",
+      "opcoes": [
+        "Escherichia coli (coliformes termotolerantes).",
+        "Oxigênio Dissolvido (OD).",
+        "Turbidez nefelométrica."
+      ],
+      "respostaCorreta": 0,
+      "explicacao": "A bactéria Escherichia coli habita o trato intestinal de animais de sangue quente e sua presença confirma contaminação por esgoto doméstico."
+    }
   },
   {
     "id": 10,
     "territorio": "nobre",
     "tipo": "avanco",
-    "titulo": "Contenção de Encostas e Relevo Favorável",
-    "descricao": "Seu bairro fica em terreno plano e conta com obras de contenção e drenagem. Nas chuvas intensas, você não precisa sair de casa às pressas.",
+    "titulo": "Contenção de Encostas e Drenagem",
+    "descricao": "O relevo plano e obras de contenção eliminam riscos de deslizamentos durante períodos chuvosos.",
     "efeitoCasas": 2,
     "pularTurnos": 0,
     "jogarNovamente": false,
-    "dadoReal": "O mercado de terras empurra famílias de baixa renda para encostas e margens de rios, áreas de risco e de proteção ambiental (APPs, Código Florestal, Lei 12.651/2012)."
+    "dadoReal": "A especulação imobiliária empurra populações de baixa renda para encostas íngremes e áreas de preservação permanente.",
+    "pergunta": {
+      "enunciado": "Segundo o Código Florestal (Lei nº 12.651/2012), encostas com declividade superior a 45° (equivalente a 100% na linha de maior declive) são classificadas como:",
+      "opcoes": [
+        "Reservas Particulares do Patrimônio Natural (RPPN).",
+        "Áreas de Preservação Permanente (APP).",
+        "Zonas Industriais de Uso Intensivo."
+      ],
+      "respostaCorreta": 1,
+      "explicacao": "Encostas acima de 45° são APPs por lei devido à alta suscetibilidade a movimentos de massa e função protetora do solo."
+    }
   },
   {
     "id": 11,
     "territorio": "nobre",
     "tipo": "avanco",
-    "titulo": "Macrodrenagem e Bacia Hidrográfica",
-    "descricao": "As galerias pluviais do seu bairro dão conta de chuvas fortes sem alagar. Você enxerga ali o que estuda sobre bacia hidrográfica e escoamento superficial.",
+    "titulo": "Sistema de Macrodrenagem Pluvial",
+    "descricao": "As galerias pluviais do bairro suportam chuvas intensas sem gerar alagamentos ou perdas materiais.",
     "efeitoCasas": 2,
     "pularTurnos": 0,
     "jogarNovamente": false,
-    "dadoReal": "A impermeabilização do solo aumenta o escoamento superficial, e sem drenagem adequada a chuva vira alagamento. A distribuição das obras de drenagem na cidade não é neutra."
+    "dadoReal": "Obras de macrodrenagem são historicamente priorizadas nos eixos comerciais e residenciais de alta renda.",
+    "pergunta": {
+      "enunciado": "Na infraestrutura de saneamento, por que o sistema separador absoluto exige que o esgoto sanitário não seja lançado nas galerias de águas pluviais?",
+      "opcoes": [
+        "Porque a água da chuva corrói as tubulações de PVC das estações de esgoto.",
+        "Porque o esgoto doméstico evapora mais rápido nas bocas de lobo.",
+        "Porque as galerias pluviais deságuam diretamente em rios ou no mar sem passar por estação de tratamento."
+      ],
+      "respostaCorreta": 2,
+      "explicacao": "No sistema separador absoluto adotado no Brasil, a rede pluvial vai direto para os corpos hídricos; ligações clandestinas de esgoto poluem rios e praias."
+    }
   },
   {
     "id": 12,
     "territorio": "nobre",
     "tipo": "coringa",
     "titulo": "CARTA CORINGA: Crise Econômica e Segregação Espacial",
-    "descricao": "Uma crise financeira fez sua família perder renda e se mudar para um bairro periférico, longe do campus e sem infraestrutura. Você agora joga na trilha da Área Periférica!",
+    "descricao": "Falência familiar e perda abrupta de renda forçam a mudança para uma região periférica sem infraestrutura. Você agora joga na trilha da Área Periférica!",
     "efeitoCasas": 0,
     "pularTurnos": 0,
     "jogarNovamente": false,
     "mudarTerritorio": "periferica",
-    "dadoReal": "O mercado de terras tende a empurrar quem perde renda para áreas mais baratas, que muitas vezes são as mais expostas a riscos ambientais e as menos atendidas por infraestrutura."
+    "dadoReal": "A dinâmica imobiliária expulsa famílias que perdem poder aquisitivo para zonas ambientalmente vulneráveis.",
+    "pergunta": {
+      "enunciado": "Como é denominado o fenômeno urbano em que a valorização imobiliária e obras de revitalização expulsam moradores de baixa renda para áreas periféricas?",
+      "opcoes": [
+        "Gentrificação.",
+        "Eutrofização.",
+        "Biorremediação."
+      ],
+      "respostaCorreta": 0,
+      "explicacao": "A gentrificação altera o perfil socioeconômico de um território, encarecendo o custo de vida e deslocando populações vulneráveis para periferias."
+    }
   },
   {
     "id": 13,
     "territorio": "periferica",
     "tipo": "consequencia",
-    "titulo": "Animais Peçonhentos e Lixo Acumulado",
-    "descricao": "Sem coleta regular, o lixo acumulado perto de casa atraiu escorpiões e ratos, e você sofreu um acidente. Fique 1 rodada sem jogar.",
+    "titulo": "Proliferação de Animais Peçonhentos",
+    "descricao": "A falta de coleta regular de lixo atraiu animais peçonhentos e você sofreu um acidente doméstico. Fique 1 rodada sem jogar.",
     "efeitoCasas": 0,
     "pularTurnos": 1,
     "jogarNovamente": false,
-    "dadoReal": "O acúmulo de lixo e entulho favorece escorpiões e roedores. O escorpionismo é um problema de saúde pública no Brasil, ligado a ambientes urbanos com resíduos acumulados."
+    "dadoReal": "O acúmulo de resíduos sólidos em áreas periféricas aumenta a incidência de acidentes com escorpiões e roedores.",
+    "pergunta": {
+      "enunciado": "Como técnico(a) em Meio Ambiente, qual medida de manejo ambiental é mais eficaz para controlar infestações urbanas de escorpiões (Tityus serrulatus)?",
+      "opcoes": [
+        "Aplicar inseticidas químicos indiscriminadamente nos bueiros.",
+        "Eliminar entulhos, vedar frestas e regularizar a coleta de resíduos para eliminar baratas (seu alimento).",
+        "Queimar os resíduos acumulados em terrenos baldios."
+      ],
+      "respostaCorreta": 1,
+      "explicacao": "Escorpiões são resistentes a venenos comuns e se abrigam em entulhos; o controle eficaz exige manejo ambiental e eliminação de abrigo e alimento."
+    }
   },
   {
     "id": 14,
     "territorio": "periferica",
     "tipo": "avanco",
-    "titulo": "Ingresso no Curso Técnico em Meio Ambiente",
-    "descricao": "Você conquistou sua vaga no Ifes e começou o curso técnico em Meio Ambiente integrado ao ensino médio. Agora você tem ferramentas para ler e transformar o seu território!",
+    "titulo": "Ingresso na Educação Profissional",
+    "descricao": "Início do semestre letivo: você conquistou sua vaga no curso técnico em Meio Ambiente do IFES e inicia sua jornada formativa!",
     "efeitoCasas": 2,
     "pularTurnos": 0,
     "jogarNovamente": false,
-    "dadoReal": "A Lei de Cotas (Lei 12.711/2012, atualizada em 2023) reserva vagas nas instituições federais, inclusive no ensino técnico de nível médio, para estudantes de escola pública, com subcotas por renda e por cor ou raça."
+    "dadoReal": "A Educação Profissional e Tecnológica (EPT) é um instrumento estratégico de emancipação social e leitura crítica do território.",
+    "pergunta": {
+      "enunciado": "Na perspectiva da Educação Ambiental Crítica e da EPT, qual é o papel do técnico em Meio Ambiente diante de conflitos socioambientais?",
+      "opcoes": [
+        "Atuar apenas na fiscalização punitiva, ignorando as condições sociais dos moradores.",
+        "Priorizar o lucro empresarial acima da legislação ambiental vigente.",
+        "Articular o conhecimento científico-tecnológico à justiça social e à participação comunitária."
+      ],
+      "respostaCorreta": 2,
+      "explicacao": "A formação técnica omnilateral no IFES busca unir rigor técnico à leitura crítica da realidade socioambiental dos territórios."
+    }
   },
   {
     "id": 15,
     "territorio": "periferica",
     "tipo": "coringa",
     "titulo": "CARTA CORINGA: Ascensão Socioeconômica e Mobilidade",
-    "descricao": "Um ganho financeiro inesperado permitiu que sua família se mudasse para um bairro com infraestrutura completa, perto do campus. Você agora joga na trilha da Área Nobre!",
+    "descricao": "Um ganho financeiro inesperado permitiu a mudança da família para um bairro com infraestrutura completa. Você agora joga na trilha da Área Nobre!",
     "efeitoCasas": 0,
     "pularTurnos": 0,
     "jogarNovamente": false,
     "mudarTerritorio": "nobre",
-    "dadoReal": "No Brasil, a ascensão social é lenta e difícil. Para a justiça ambiental, viver em um ambiente saudável é um direito de todos, e não um privilégio de quem pode pagar."
+    "dadoReal": "No Brasil, a mobilidade social individual é rara e evidencia como o acesso a direitos ambientais depende do poder aquisitivo.",
+    "pergunta": {
+      "enunciado": "O Artigo 225 da Constituição Federal de 1988 estabelece que o meio ambiente ecologicamente equilibrado é:",
+      "opcoes": [
+        "Um bem de uso comum do povo e essencial à sadia qualidade de vida, impondo-se ao Poder Público e à coletividade o dever de defendê-lo.",
+        "Um privilégio restrito aos bairros que pagam taxas ambientais adicionais.",
+        "Uma responsabilidade exclusiva de organizações não governamentais."
+      ],
+      "respostaCorreta": 0,
+      "explicacao": "O Art. 225 da CF/88 garante o direito universal ao meio ambiente equilibrado, evidenciando que a desigualdade territorial viola um direito constitucional."
+    }
   },
   {
     "id": 16,
     "territorio": "periferica",
     "tipo": "consequencia",
-    "titulo": "Deslizamento na Via de Acesso",
-    "descricao": "Fortes chuvas derrubaram parte de uma encosta na única via que liga seu bairro ao ponto de ônibus e ao instituto. Fique 1 rodada sem jogar.",
+    "titulo": "Deslizamento de Encosta na Via Principal",
+    "descricao": "Fortes chuvas provocaram queda de barreira na única via de acesso ao transporte público e à escola. Fique 1 rodada sem jogar.",
     "efeitoCasas": 0,
     "pularTurnos": 1,
     "jogarNovamente": false,
-    "dadoReal": "IBGE e Cemaden estimaram 8,3 milhões de pessoas em áreas de risco de inundação e deslizamento em 872 municípios monitorados (dados de 2010). Análises que cruzam essas áreas com cor ou raça apontam maior presença de população negra e indígena nesses municípios."
+    "dadoReal": "Populações negras e periféricas representam a maioria das vítimas de deslizamentos em áreas urbanas brasileiras.",
+    "pergunta": {
+      "enunciado": "Diante de uma encosta instável em área urbana ocupada, qual medida técnica preventiva é prioritária para evitar deslizamentos?",
+      "opcoes": [
+        "Retirar toda a vegetação rasteira para deixar o solo exposto ao sol.",
+        "Implantar sistema de drenagem superficial, cobertura vegetal adequada e acionar a Defesa Civil.",
+        "Construir muros rígidos sem furos de drenagem (barbacãs) na base do talude."
+      ],
+      "respostaCorreta": 1,
+      "explicacao": "A drenagem evita o encharcamento e aumento de peso do solo, enquanto a vegetação estabiliza a superfície e o mapeamento da Defesa Civil protege vidas."
+    }
   },
   {
     "id": 17,
     "territorio": "periferica",
     "tipo": "consequencia",
-    "titulo": "Ilha de Calor e Poluição do Ar",
-    "descricao": "O trajeto até o ponto de ônibus tem pouca sombra, muito asfalto e passa ao lado de uma indústria. O calor e a fumaça causaram mal-estar. Fique 1 rodada sem jogar.",
+    "titulo": "Ilha de Calor e Poluição Atmosférica",
+    "descricao": "O trajeto sem arborização e próximo a emissões industriais causou exaustão térmica e mal-estar. Fique 1 rodada sem jogar.",
     "efeitoCasas": 0,
     "pularTurnos": 1,
     "jogarNovamente": false,
-    "dadoReal": "Estudos em cidades brasileiras, como Cuiabá e Natal, associam temperaturas mais altas a bairros periféricos e com maior proporção de população negra."
+    "dadoReal": "O conceito de Racismo Ambiental explica a exposição desproporcional de comunidades periféricas a poluentes e extremos climáticos.",
+    "pergunta": {
+      "enunciado": "Qual poluente atmosférico fino (PM2,5), comum próximo a rodovias e polos industriais, penetra profundamente nos alvéolos pulmonares?",
+      "opcoes": [
+        "Vapor d'água condensado.",
+        "Gás nitrogênio molecular (N₂).",
+        "Material Particulado com diâmetro aerodinâmico inferior a 2,5 micrômetros."
+      ],
+      "respostaCorreta": 2,
+      "explicacao": "O PM2,5 (regulado pela Resolução CONAMA nº 491/2018) atinge os alvéolos pulmonares e a corrente sanguínea, agravando doenças respiratórias e cardiovasculares."
+    }
   },
   {
     "id": 18,
     "territorio": "periferica",
     "tipo": "consequencia",
-    "titulo": "Falta de Água na Escola e na Comunidade",
-    "descricao": "A rede de água falhou mais uma vez na sua região, e a aula prática de análise de água foi cancelada por falta de abastecimento.",
+    "titulo": "Desabastecimento Hídrico na Escola",
+    "descricao": "Mais uma vez faltou água na rede pública da região e as aulas práticas foram suspensas.",
     "efeitoCasas": -1,
     "pularTurnos": 0,
     "jogarNovamente": false,
-    "dadoReal": "Mais de 30 milhões de brasileiros ainda não têm acesso à água potável (Trata Brasil, 2026). A intermitência no abastecimento compromete aulas, higiene e saúde."
+    "dadoReal": "A intermitência no abastecimento de água compromete o calendário escolar e o direito à educação nas periferias.",
+    "pergunta": {
+      "enunciado": "Segundo a Política Nacional de Recursos Hídricos (Lei nº 9.433/1997), em situações de escassez hídrica, qual é o uso prioritário dos recursos hídricos?",
+      "opcoes": [
+        "O consumo humano e a dessedentação de animais.",
+        "A irrigação de monoculturas de exportação.",
+        "O resfriamento de processos industriais."
+      ],
+      "respostaCorreta": 0,
+      "explicacao": "O Art. 1º, inciso III da Lei das Águas determina que, em situações de escassez, o uso prioritário é o consumo humano e a dessedentação animal."
+    }
   },
   {
     "id": 19,
     "territorio": "periferica",
     "tipo": "consequencia",
     "titulo": "Contaminação por Água Imprópria",
-    "descricao": "No caminho para a aula, você teve contato com água de enxurrada misturada com esgoto e contraiu uma infecção gastrointestinal. Fique 2 rodadas sem jogar.",
+    "descricao": "O contato com água contaminada durante o deslocamento causou infecção gastrointestinal. Fique 2 rodadas sem jogar.",
     "efeitoCasas": 0,
     "pularTurnos": 2,
     "jogarNovamente": false,
-    "dadoReal": "Diarreias, hepatite A e leptospirose estão entre as doenças de veiculação hídrica associadas à falta de saneamento, e causam internações e faltas à escola e ao trabalho (Trata Brasil)."
+    "dadoReal": "Doenças de veiculação hídrica são uma das principais causas de afastamento escolar e laboral em áreas sem saneamento.",
+    "pergunta": {
+      "enunciado": "Em situações de emergência ou falta de acesso à água tratada na rede pública, qual é o procedimento técnico doméstico recomendado para tornar a água segura para consumo?",
+      "opcoes": [
+        "Apenas deixar a água em repouso na sombra por 10 minutos.",
+        "Filtração seguida de fervura (por pelo menos 1 minuto) ou desinfecção com hipoclorito de sódio a 2,5%.",
+        "Adicionar sal de cozinha para eliminar bactérias e vírus."
+      ],
+      "respostaCorreta": 1,
+      "explicacao": "A filtração remove sólidos suspensos e a fervura ou cloração (2 gotas de hipoclorito a 2,5% por litro por 30 minutos) inativa microrganismos patogênicos."
+    }
   },
   {
     "id": 20,
     "territorio": "periferica",
     "tipo": "avanco",
     "titulo": "Mobilização Comunitária e Controle Social",
-    "descricao": "Moradores se organizaram, com apoio de estudantes do curso de Meio Ambiente que mapearam os pontos de descarte irregular, e pressionaram a prefeitura a remover um lixão perto da escola.",
+    "descricao": "A organização dos moradores pressionou o poder público e garantiu a remoção de um lixão irregular próximo à escola.",
     "efeitoCasas": 1,
     "pularTurnos": 0,
     "jogarNovamente": false,
-    "dadoReal": "A Política Nacional de Resíduos Sólidos (Lei 12.305/2010) previa o fim dos lixões, e o Marco do Saneamento (Lei 14.026/2020) estendeu os prazos. Participação social e fiscalização são essenciais para que a lei saia do papel."
+    "dadoReal": "A participação popular e os movimentos de justiça ambiental são fundamentais para conquistar políticas públicas nos territórios.",
+    "pergunta": {
+      "enunciado": "Qual instrumento legal permite que qualquer cidadão ou associação comunitária acione a Justiça para proteger o meio ambiente contra danos causados por lixões ou poluição?",
+      "opcoes": [
+        "Alvará de Funcionamento Comercial.",
+        "Outorga de Direito de Uso de Recursos Hídricos.",
+        "Ação Popular e Ação Civil Pública Ambiental."
+      ],
+      "respostaCorreta": 2,
+      "explicacao": "A Ação Popular (CF/88) e a Ação Civil Pública (Lei nº 7.347/1985) são instrumentos fundamentais de controle social e defesa ambiental."
+    }
   },
   {
     "id": 21,
     "territorio": "periferica",
     "tipo": "consequencia",
     "titulo": "Esgoto a Céu Aberto e Leptospirose",
-    "descricao": "O valão aberto perto da sua casa transborda a cada chuva, e você contraiu leptospirose, o que atrapalhou sua rotina de estudos.",
+    "descricao": "O valão a céu aberto na comunidade favoreceu a contaminação e você contraiu leptospirose.",
     "efeitoCasas": -1,
     "pularTurnos": 0,
     "jogarNovamente": false,
-    "dadoReal": "Victor de Jesus (2020) analisa como a precarização do saneamento básico no Brasil expressa racismo institucional nas políticas públicas."
+    "dadoReal": "Victor de Jesus (2020) aponta como a precarização do saneamento básico no Brasil reflete o racismo institucional.",
+    "pergunta": {
+      "enunciado": "Para comunidades periféricas sem rede coletora centralizada, qual solução descentralizada de saneamento ecológico trata o esgoto doméstico aproveitando processos biológicos?",
+      "opcoes": [
+        "Fossa séptica biodigestora ou zona de raízes (wetlands construídos).",
+        "Fossa negra (sumidouro direto no lençol freático).",
+        "Lançamento direto em córregos canalizados."
+      ],
+      "respostaCorreta": 0,
+      "explicacao": "Sistemas como biodigestores e wetlands construídos tratam o efluente doméstico com baixo custo, evitando a contaminação do solo e dos córregos."
+    }
   },
   {
     "id": 22,
     "territorio": "periferica",
     "tipo": "consequencia",
     "titulo": "Interdição pela Defesa Civil",
-    "descricao": "Após dias de chuva forte, a Defesa Civil interditou sua rua por risco de desabamento. Fique 1 rodada sem jogar.",
+    "descricao": "Após chuvas intensas, a Defesa Civil interditou sua rua por risco iminente de desabamento. Fique 1 rodada sem jogar.",
     "efeitoCasas": 0,
     "pularTurnos": 1,
     "jogarNovamente": false,
-    "dadoReal": "A Política Nacional de Proteção e Defesa Civil (Lei 12.608/2012) prevê o mapeamento de áreas de risco e a prevenção de desastres. Sem política habitacional segura, famílias de baixa renda acabam ocupando áreas de risco."
+    "dadoReal": "A ausência de políticas habitacionais seguras obriga famílias trabalhadoras a ocuparem áreas de risco geotécnico.",
+    "pergunta": {
+      "enunciado": "Qual indicador visual em campo indica movimentação iminente de massa em uma encosta ocupada durante períodos chuvosos?",
+      "opcoes": [
+        "Presença de líquens nos troncos das árvores.",
+        "Trincas no solo ou nas paredes, inclinação de postes/árvores e água barrenta minando na base do morro.",
+        "Diminuição da umidade relativa do ar durante a tarde."
+      ],
+      "respostaCorreta": 1,
+      "explicacao": "Fendas no terreno, postes inclinados e surgência de água turva no pé do talude são sinais clássicos de ruptura iminente do solo."
+    }
   }
 ]
