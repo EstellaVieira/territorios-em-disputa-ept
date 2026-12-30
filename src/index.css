@@ -706,3 +706,44 @@ button,
   border-radius: 2px;
   pointer-events: none;
 }
+
+.partida {
+  grid-template-columns: auto 320px;
+  justify-content: center;
+  width: fit-content;
+  max-width: 100%;
+  margin: 0 auto;
+  align-items: stretch;
+}
+
+.partida aside {
+  height: calc(100vh - 190px);
+  align-content: space-between;
+  background: rgba(250, 248, 244, 0.82);
+  border: 1px solid rgba(77, 47, 27, 0.14);
+  border-radius: 20px;
+  padding: 1rem;
+  box-shadow: 0 2px 10px rgba(42, 28, 18, 0.04);
+}
+
+.tabuleiro {
+  width: auto;
+  height: calc(100vh - 190px);
+  max-width: 100%;
+}
+
+@media (max-width: 900px) {
+  .partida {
+    grid-template-columns: 1fr;
+  }
+
+  .partida aside {
+    height: auto;
+    align-content: start;
+  }
+
+  .tabuleiro {
+    width: 100%;
+    height: auto;
+  }
+}

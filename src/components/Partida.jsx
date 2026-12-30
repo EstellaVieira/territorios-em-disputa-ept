@@ -18,6 +18,13 @@ export function Partida({ partida, conteudo, onSortear, onResponder, onAplicar, 
       <Tabuleiro times={partida.times} idDaVez={vez.id} />
 
       <aside>
+      {partida.config.influencia && (
+          <div className="mobilizacao">
+            <p><strong>Mobilização coletiva</strong> {partida.mobilizacao} de {META_MOBILIZACAO}</p>
+            <meter min="0" max={META_MOBILIZACAO} value={partida.mobilizacao} />
+          </div>
+        )}
+
         <div className="ordem-bolinhas" aria-label="Ordem de jogada">
           <span className="ordem-titulo">Ordem de jogada</span>
           <div className="ordem-lista">
@@ -43,6 +50,8 @@ export function Partida({ partida, conteudo, onSortear, onResponder, onAplicar, 
           </div>
         </div>
 
+       
+
         <div className={`vez ${vez.area}`}>
           <p>Vez de</p>
           <h2>{vez.numero}. {vez.nome}</h2>
@@ -66,14 +75,6 @@ export function Partida({ partida, conteudo, onSortear, onResponder, onAplicar, 
     </li>
   ))}
 </ol>
-
-
-        {partida.config.influencia && (
-          <div className="mobilizacao">
-            <p><strong>Mobilização coletiva</strong> {partida.mobilizacao} de {META_MOBILIZACAO}</p>
-            <meter min="0" max={META_MOBILIZACAO} value={partida.mobilizacao} />
-          </div>
-        )}
       </aside>
 
       {partida.jogada && (
