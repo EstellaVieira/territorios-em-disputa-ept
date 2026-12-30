@@ -1,0 +1,659 @@
+{
+  "versao": 1,
+  "titulo": "Territórios em Disputa",
+  "subtitulo": "Racismo ambiental no curso técnico em Meio Ambiente",
+  "areas": {
+   "periferica": "Área periférica",
+   "nobre": "Área nobre"
+  },
+  "debate": [
+   "O que mais chamou a atenção de vocês durante o jogo?",
+   "Como se sentiram em relação ao resultado final?",
+   "Quais situações das cartas já aconteceram com vocês ou com pessoas próximas?",
+   "Por que, mesmo sendo maioria, as equipes da periferia estavam em desvantagem?",
+   "Acertar as perguntas foi suficiente para superar as barreiras? Por quê?",
+   "Como um técnico em Meio Ambiente pode reduzir ou reforçar essas desigualdades?"
+  ],
+  "cartas": [
+   {
+    "id": "n01",
+    "area": "nobre",
+    "tema": "mobilidade",
+    "desenho": "escola",
+    "casas": 1,
+    "pular": 0,
+    "jogarNovamente": false,
+    "mudarPara": null,
+    "titulo": "Rota sem imprevistos",
+    "texto": "Hoje deu tudo certo: você chegou à aula técnica sem nenhum problema no caminho.",
+    "saber": "Chegar à aula sem obstáculos parece apenas sorte, mas depende de drenagem, transporte e manutenção que nem todo bairro recebe."
+   },
+   {
+    "id": "n02",
+    "area": "nobre",
+    "tema": "mobilidade",
+    "desenho": "onibus",
+    "casas": 2,
+    "pular": 0,
+    "jogarNovamente": false,
+    "mudarPara": null,
+    "titulo": "Rua asfaltada e transporte na porta",
+    "texto": "Sua rua é asfaltada e o ônibus escolar passa perto de casa.",
+    "saber": "O Estatuto da Cidade (Lei 10.257/2001) garante o direito a cidades sustentáveis, o que inclui transporte e infraestrutura."
+   },
+   {
+    "id": "n03",
+    "area": "nobre",
+    "tema": "encosta",
+    "desenho": "escola",
+    "casas": 2,
+    "pular": 0,
+    "jogarNovamente": false,
+    "mudarPara": null,
+    "titulo": "Campus em terreno estável",
+    "texto": "Sua escola fica bem localizada e não sofre com riscos de deslizamento.",
+    "saber": "O mapeamento de áreas de risco integra a Política Nacional de Proteção e Defesa Civil (Lei 12.608/2012)."
+   },
+   {
+    "id": "n04",
+    "area": "nobre",
+    "tema": "residuos",
+    "desenho": "coleta",
+    "casas": 2,
+    "pular": 0,
+    "jogarNovamente": true,
+    "mudarPara": null,
+    "titulo": "Coleta seletiva em dia",
+    "texto": "A prefeitura recolhe o lixo e os recicláveis com regularidade no seu bairro.",
+    "saber": "A Política Nacional de Resíduos Sólidos (Lei 12.305/2010) define prioridades: não gerar, reduzir, reutilizar, reciclar, tratar e só então dispor."
+   },
+   {
+    "id": "n05",
+    "area": "nobre",
+    "tema": "infra",
+    "desenho": "buraco",
+    "casas": 2,
+    "pular": 0,
+    "jogarNovamente": false,
+    "mudarPara": null,
+    "titulo": "Reparo na mesma semana",
+    "texto": "As chuvas abriram um buraco na sua rua, e a equipe de obras consertou em poucos dias.",
+    "saber": "O problema pode ocorrer em qualquer lugar. A desigualdade aparece também no tempo que o poder público leva para responder."
+   },
+   {
+    "id": "n06",
+    "area": "nobre",
+    "tema": "calor",
+    "desenho": "arvores",
+    "casas": 1,
+    "pular": 0,
+    "jogarNovamente": true,
+    "mudarPara": null,
+    "titulo": "Caminho arborizado",
+    "texto": "O trajeto até a escola é cheio de árvores, o que ameniza o calor nos dias quentes.",
+    "saber": "A vegetação urbana reduz ilhas de calor por meio do sombreamento e da evapotranspiração."
+   },
+   {
+    "id": "n07",
+    "area": "nobre",
+    "tema": "agua",
+    "desenho": "torneira",
+    "casas": 2,
+    "pular": 0,
+    "jogarNovamente": false,
+    "mudarPara": null,
+    "titulo": "Laboratórios abastecidos",
+    "texto": "Sua escola não tem problema de abastecimento de água e as aulas práticas acontecem.",
+    "saber": "Sem água não há análise em laboratório, limpeza nem alimentação: o saneamento também é condição para estudar."
+   },
+   {
+    "id": "n08",
+    "area": "nobre",
+    "tema": "agua",
+    "desenho": "chuveiro",
+    "casas": 2,
+    "pular": 0,
+    "jogarNovamente": false,
+    "mudarPara": null,
+    "titulo": "Água tratada em casa",
+    "texto": "O local onde você mora conta com água tratada.",
+    "saber": "No Brasil, o padrão de potabilidade é definido pela Portaria GM/MS 888/2021."
+   },
+   {
+    "id": "n09",
+    "area": "nobre",
+    "tema": "residuos",
+    "desenho": "bairro",
+    "casas": 2,
+    "pular": 0,
+    "jogarNovamente": false,
+    "mudarPara": null,
+    "titulo": "Bairro sem lixão",
+    "texto": "Não há lixão na sua região, o que reduz a presença de ratos e o risco de leptospirose.",
+    "saber": "A leptospirose é transmitida principalmente pelo contato com água ou lama contaminada pela urina de roedores."
+   },
+   {
+    "id": "n10",
+    "area": "nobre",
+    "tema": "encosta",
+    "desenho": "bairro",
+    "casas": 2,
+    "pular": 0,
+    "jogarNovamente": false,
+    "mudarPara": null,
+    "titulo": "Moradia fora da encosta",
+    "texto": "Você não mora em área de encosta e não precisa se preocupar com deslizamentos.",
+    "saber": "Morar longe do risco costuma ter um preço, e esse preço seleciona quem pode ficar seguro."
+   },
+   {
+    "id": "n11",
+    "area": "nobre",
+    "tema": "drenagem",
+    "desenho": "drenagem",
+    "casas": 2,
+    "pular": 0,
+    "jogarNovamente": false,
+    "mudarPara": null,
+    "titulo": "Drenagem que funciona",
+    "texto": "Sua rua tem sistema de drenagem e você não precisa se preocupar com alagamentos.",
+    "saber": "Drenagem e manejo de águas pluviais fazem parte do saneamento básico (Lei 11.445/2007)."
+   },
+   {
+    "id": "n12",
+    "area": "nobre",
+    "tema": "conceito",
+    "desenho": "escola",
+    "casas": 3,
+    "pular": 0,
+    "jogarNovamente": false,
+    "mudarPara": null,
+    "titulo": "Primeiro dia no curso técnico",
+    "texto": "Começam as aulas! Hoje é o seu primeiro dia no curso técnico.",
+    "saber": "O mesmo primeiro dia não começa do mesmo ponto para todas as pessoas."
+   },
+   {
+    "id": "n13",
+    "area": "nobre",
+    "tema": "conceito",
+    "desenho": "carteira",
+    "casas": 0,
+    "pular": 0,
+    "jogarNovamente": false,
+    "mudarPara": "periferica",
+    "titulo": "Perda de renda da família",
+    "texto": "Um investimento ruim fez sua família perder o dinheiro e mudar de bairro. Agora você joga como morador da área periférica.",
+    "saber": "Sem renda, a moradia possível costuma estar onde há menos infraestrutura e mais risco."
+   },
+   {
+    "id": "p01",
+    "area": "periferica",
+    "tema": "residuos",
+    "desenho": "lixo",
+    "casas": 0,
+    "pular": 1,
+    "jogarNovamente": false,
+    "mudarPara": null,
+    "titulo": "Lixo acumulado e animais peçonhentos",
+    "texto": "A falta de coleta atraiu animais peçonhentos e você foi picado.",
+    "saber": "Entulho e lixo acumulados oferecem abrigo e alimento a escorpiões, baratas e roedores."
+   },
+   {
+    "id": "p02",
+    "area": "periferica",
+    "tema": "conceito",
+    "desenho": "escola",
+    "casas": 2,
+    "pular": 0,
+    "jogarNovamente": false,
+    "mudarPara": null,
+    "titulo": "Primeiro dia no curso técnico",
+    "texto": "Começam as aulas! Hoje é o seu primeiro dia no curso técnico.",
+    "saber": "Acessar a Educação Profissional é uma conquista, e permanecer nela depende também das condições do território."
+   },
+   {
+    "id": "p03",
+    "area": "periferica",
+    "tema": "conceito",
+    "desenho": "premio",
+    "casas": 0,
+    "pular": 0,
+    "jogarNovamente": false,
+    "mudarPara": "nobre",
+    "titulo": "Prêmio de loteria",
+    "texto": "Sua família ganhou na loteria e se mudou. Agora você joga como morador da área nobre.",
+    "saber": "A carta é um acaso extremo de propósito: a mudança individual não resolve o problema de quem continua no território."
+   },
+   {
+    "id": "p04",
+    "area": "periferica",
+    "tema": "encosta",
+    "desenho": "encosta",
+    "casas": 0,
+    "pular": 1,
+    "jogarNovamente": false,
+    "mudarPara": null,
+    "titulo": "Encosta deslizou na via",
+    "texto": "Um deslizamento bloqueou a principal via de acesso à escola.",
+    "saber": "Chuva é fenômeno natural. O desastre depende de quem está exposto e das obras que foram ou não foram feitas."
+   },
+   {
+    "id": "p05",
+    "area": "periferica",
+    "tema": "calor",
+    "desenho": "industria",
+    "casas": 0,
+    "pular": 1,
+    "jogarNovamente": false,
+    "mudarPara": null,
+    "titulo": "Calor, fumaça e nenhuma árvore",
+    "texto": "Sem árvores no caminho e perto de chaminés, o mormaço fez você passar mal.",
+    "saber": "Onde há pouca vegetação e muita superfície impermeável, a temperatura tende a ser mais alta."
+   },
+   {
+    "id": "p06",
+    "area": "periferica",
+    "tema": "agua",
+    "desenho": "torneira",
+    "casas": -1,
+    "pular": 0,
+    "jogarNovamente": false,
+    "mudarPara": null,
+    "titulo": "Aulas suspensas sem água",
+    "texto": "Mais uma vez faltou água na sua escola e as aulas práticas foram canceladas.",
+    "saber": "Quando a falta de água se repete, ela deixa de ser um imprevisto e vira um padrão de desatendimento."
+   },
+   {
+    "id": "p07",
+    "area": "periferica",
+    "tema": "agua",
+    "desenho": "doente",
+    "casas": 0,
+    "pular": 2,
+    "jogarNovamente": false,
+    "mudarPara": null,
+    "titulo": "Contato com água contaminada",
+    "texto": "O contato com água suja deixou você doente.",
+    "saber": "Doenças de veiculação hídrica afastam pessoas do estudo e do trabalho."
+   },
+   {
+    "id": "p08",
+    "area": "periferica",
+    "tema": "participacao",
+    "desenho": "protesto",
+    "casas": 1,
+    "pular": 0,
+    "jogarNovamente": false,
+    "mudarPara": null,
+    "titulo": "A comunidade se organizou",
+    "texto": "Um protesto dos moradores fez a prefeitura acabar com o lixão em frente à escola.",
+    "saber": "A participação popular é um princípio da justiça ambiental: a conquista aqui é coletiva."
+   },
+   {
+    "id": "p09",
+    "area": "periferica",
+    "tema": "esgoto",
+    "desenho": "esgoto",
+    "casas": -1,
+    "pular": 0,
+    "jogarNovamente": false,
+    "mudarPara": null,
+    "titulo": "Esgoto a céu aberto",
+    "texto": "O valão atraiu ratos e você contraiu leptospirose.",
+    "saber": "O Marco Legal do Saneamento (Lei 14.026/2020) fixou metas até 2033: 99% com água potável e 90% com coleta e tratamento de esgoto."
+   },
+   {
+    "id": "p10",
+    "area": "periferica",
+    "tema": "agua",
+    "desenho": "chuveiro",
+    "casas": 2,
+    "pular": 0,
+    "jogarNovamente": false,
+    "mudarPara": null,
+    "titulo": "A água voltou",
+    "texto": "A água chegou e hoje você poderá ir para a escola.",
+    "saber": "Note que o avanço aqui é apenas receber o que na área nobre já é rotina."
+   },
+   {
+    "id": "p11",
+    "area": "periferica",
+    "tema": "encosta",
+    "desenho": "alerta",
+    "casas": 0,
+    "pular": 1,
+    "jogarNovamente": false,
+    "mudarPara": null,
+    "titulo": "Rua interditada pela Defesa Civil",
+    "texto": "Você mora em área de risco. Após fortes chuvas, a rua foi interditada por risco de desabamento.",
+    "saber": "Ninguém escolhe o risco por gosto: falta de política habitacional empurra famílias para terrenos instáveis."
+   },
+   {
+    "id": "p12",
+    "area": "periferica",
+    "tema": "agua",
+    "desenho": "torneira",
+    "casas": 0,
+    "pular": 1,
+    "jogarNovamente": false,
+    "mudarPara": null,
+    "titulo": "Três dias sem água no bairro",
+    "texto": "Seu bairro está sem água há três dias.",
+    "saber": "Na pesquisa que originou o jogo, a falta frequente de água foi o problema mais citado pelos estudantes."
+   },
+   {
+    "id": "p13",
+    "area": "periferica",
+    "tema": "drenagem",
+    "desenho": "alagamento",
+    "casas": 0,
+    "pular": 1,
+    "jogarNovamente": false,
+    "mudarPara": null,
+    "titulo": "Casa alagada",
+    "texto": "Com as fortes chuvas, sua casa alagou completamente e você perdeu tudo.",
+    "saber": "Impermeabilização, ocupação de várzeas e drenagem insuficiente agravam os alagamentos."
+   }
+  ],
+  "perguntas": [
+   {
+    "id": "q01",
+    "tema": "conceito",
+    "enunciado": "O que caracteriza o racismo ambiental?",
+    "correta": "A distribuição desigual de riscos e danos ambientais, que recai mais sobre grupos racializados e periféricos",
+    "erradas": [
+     "Qualquer impacto ambiental que atinja muitas pessoas ao mesmo tempo",
+     "A falta de interesse de certos grupos pela preservação da natureza",
+     "Um problema restrito a atitudes individuais de preconceito"
+    ],
+    "explicacao": "O foco está em quem é exposto ao risco e em quem tem poder de decidir sobre o território."
+   },
+   {
+    "id": "q02",
+    "tema": "conceito",
+    "enunciado": "Por que o racismo ambiental é considerado estrutural?",
+    "correta": "Porque é reproduzido por instituições, políticas e pela organização histórica das cidades",
+    "erradas": [
+     "Porque só acontece quando há intenção declarada de discriminar",
+     "Porque decorre apenas de fenômenos naturais inevitáveis",
+     "Porque depende somente do esforço de cada família"
+    ],
+    "explicacao": "Silvio Almeida descreve o racismo como parte do funcionamento normal das estruturas sociais."
+   },
+   {
+    "id": "q03",
+    "tema": "conceito",
+    "enunciado": "O que a justiça ambiental defende?",
+    "correta": "Ambiente saudável para todas as pessoas e participação nas decisões que afetam o território",
+    "erradas": [
+     "Que os riscos sejam levados para onde houver menos reclamação",
+     "Que apenas especialistas decidam sobre obras e licenças",
+     "Que a proteção ambiental valha só para áreas sem moradores"
+    ],
+    "explicacao": "Distribuição justa e participação caminham juntas."
+   },
+   {
+    "id": "q04",
+    "tema": "conceito",
+    "enunciado": "Na atuação de um técnico em Meio Ambiente, qual informação ajuda a revelar injustiça ambiental em um diagnóstico?",
+    "correta": "Cruzar os dados ambientais com renda, raça/cor e localização da população atingida",
+    "erradas": [
+     "Registrar somente os parâmetros físico-químicos",
+     "Avaliar apenas os bairros que abriram reclamação formal",
+     "Usar a média do município como retrato de todos os bairros"
+    ],
+    "explicacao": "Médias gerais escondem desigualdades entre territórios."
+   },
+   {
+    "id": "q05",
+    "tema": "conceito",
+    "enunciado": "No licenciamento de um empreendimento, qual estudo avalia previamente impactos significativos sobre o meio físico, biológico e socioeconômico?",
+    "correta": "Estudo de Impacto Ambiental (EIA), com seu Relatório (RIMA)",
+    "erradas": [
+     "Alvará de funcionamento",
+     "Nota fiscal de transporte de resíduos",
+     "Laudo de vistoria de veículos"
+    ],
+    "explicacao": "A Resolução CONAMA 001/1986 trata do EIA/RIMA."
+   },
+   {
+    "id": "q06",
+    "tema": "agua",
+    "enunciado": "Qual é o indicador microbiológico usado para apontar contaminação fecal da água?",
+    "correta": "Escherichia coli",
+    "erradas": [
+     "Turbidez",
+     "Dureza total",
+     "Condutividade elétrica"
+    ],
+    "explicacao": "A presença de E. coli indica contaminação de origem fecal."
+   },
+   {
+    "id": "q07",
+    "tema": "agua",
+    "enunciado": "Uma água transparente e sem cheiro pode ser considerada potável?",
+    "correta": "Não, a potabilidade depende de análises que atendam ao padrão definido em norma",
+    "erradas": [
+     "Sim, se não houver cor visível",
+     "Sim, se vier de um poço profundo",
+     "Sim, se o gosto for agradável"
+    ],
+    "explicacao": "Muitos contaminantes e patógenos são invisíveis."
+   },
+   {
+    "id": "q08",
+    "tema": "agua",
+    "enunciado": "Em uma Estação de Tratamento de Água convencional, qual é a função da coagulação?",
+    "correta": "Desestabilizar partículas em suspensão para que possam se agregar",
+    "erradas": [
+     "Eliminar todos os microrganismos",
+     "Adicionar flúor para prevenir cáries",
+     "Remover sais dissolvidos por membranas"
+    ],
+    "explicacao": "Depois vêm floculação, decantação, filtração e desinfecção."
+   },
+   {
+    "id": "q09",
+    "tema": "agua",
+    "enunciado": "Na interrupção frequente do abastecimento, qual prática aumenta o risco sanitário?",
+    "correta": "Armazenar água em recipientes destampados",
+    "erradas": [
+     "Limpar periodicamente a caixa-d’água",
+     "Manter o reservatório fechado",
+     "Ferver a água de procedência duvidosa"
+    ],
+    "explicacao": "Recipientes abertos favorecem contaminação e o mosquito Aedes aegypti."
+   },
+   {
+    "id": "q10",
+    "tema": "esgoto",
+    "enunciado": "O que indica uma DBO alta em um corpo d’água que recebe esgoto?",
+    "correta": "Muita matéria orgânica biodegradável, com grande consumo de oxigênio",
+    "erradas": [
+     "Água rica em oxigênio e própria para consumo",
+     "Ausência de matéria orgânica",
+     "Baixa temperatura da água"
+    ],
+    "explicacao": "DBO é a Demanda Bioquímica de Oxigênio."
+   },
+   {
+    "id": "q11",
+    "tema": "esgoto",
+    "enunciado": "Qual alternativa descreve corretamente o tratamento de esgoto?",
+    "correta": "Remover poluentes e patógenos antes de devolver o efluente ao ambiente",
+    "erradas": [
+     "Apenas afastar o esgoto das casas por meio de valas",
+     "Diluir o esgoto na galeria de água da chuva",
+     "Cobrir o valão para que ele não seja visto"
+    ],
+    "explicacao": "Coletar sem tratar apenas transfere o problema de lugar."
+   },
+   {
+    "id": "q12",
+    "tema": "esgoto",
+    "enunciado": "Qual é a principal via de transmissão da leptospirose em áreas alagadas?",
+    "correta": "Contato da pele ou mucosas com água contaminada pela urina de roedores",
+    "erradas": [
+     "Picada de mosquito",
+     "Gotículas de tosse",
+     "Consumo de alimentos muito salgados"
+    ],
+    "explicacao": "Saneamento e controle de roedores previnem a doença."
+   },
+   {
+    "id": "q13",
+    "tema": "residuos",
+    "enunciado": "Qual é a destinação ambientalmente adequada para rejeitos, segundo a política nacional?",
+    "correta": "Disposição em aterro sanitário",
+    "erradas": [
+     "Lixão a céu aberto",
+     "Queima no quintal",
+     "Descarte em terrenos vazios"
+    ],
+    "explicacao": "Lixões contaminam solo e água e atraem vetores."
+   },
+   {
+    "id": "q14",
+    "tema": "residuos",
+    "enunciado": "O líquido escuro gerado pela decomposição do lixo, capaz de contaminar solo e água subterrânea, é o:",
+    "correta": "Chorume (lixiviado)",
+    "erradas": [
+     "Biogás",
+     "Composto orgânico",
+     "Lodo ativado"
+    ],
+    "explicacao": "Aterros sanitários impermeabilizam o solo e coletam o lixiviado."
+   },
+   {
+    "id": "q15",
+    "tema": "residuos",
+    "enunciado": "Na hierarquia da Política Nacional de Resíduos Sólidos, o que vem primeiro?",
+    "correta": "Não geração",
+    "erradas": [
+     "Reciclagem",
+     "Tratamento",
+     "Disposição final"
+    ],
+    "explicacao": "A ordem é: não geração, redução, reutilização, reciclagem, tratamento e disposição final."
+   },
+   {
+    "id": "q16",
+    "tema": "encosta",
+    "enunciado": "Qual fator aumenta a chance de deslizamento em uma encosta?",
+    "correta": "Solo encharcado, retirada da vegetação e cortes sem contenção",
+    "erradas": [
+     "Presença de vegetação com raízes profundas",
+     "Drenagem que afasta a água do talude",
+     "Obras de contenção com manutenção"
+    ],
+    "explicacao": "A água aumenta o peso do solo e reduz sua resistência."
+   },
+   {
+    "id": "q17",
+    "tema": "encosta",
+    "enunciado": "Qual instrumento ajuda o poder público a prevenir desastres em áreas habitadas?",
+    "correta": "Mapeamento de áreas de risco com plano de contingência",
+    "erradas": [
+     "Esperar o período de chuvas para agir",
+     "Retirar os moradores sem oferecer moradia",
+     "Divulgar os alertas apenas depois do evento"
+    ],
+    "explicacao": "Prevenção combina mapeamento, obras, alerta e política habitacional."
+   },
+   {
+    "id": "q18",
+    "tema": "drenagem",
+    "enunciado": "Por que a impermeabilização do solo favorece alagamentos?",
+    "correta": "Reduz a infiltração e aumenta o escoamento superficial",
+    "erradas": [
+     "Aumenta a recarga do lençol freático",
+     "Faz a chuva cair com menos intensidade",
+     "Diminui o volume de água nas galerias"
+    ],
+    "explicacao": "Mais escoamento em menos tempo sobrecarrega a drenagem."
+   },
+   {
+    "id": "q19",
+    "tema": "drenagem",
+    "enunciado": "Qual é um exemplo de solução baseada na natureza para drenagem urbana?",
+    "correta": "Jardins de chuva",
+    "erradas": [
+     "Canalizar e tampar todos os rios",
+     "Asfaltar os quintais",
+     "Aterrar as áreas de várzea"
+    ],
+    "explicacao": "Jardins de chuva retêm e infiltram parte da água."
+   },
+   {
+    "id": "q20",
+    "tema": "calor",
+    "enunciado": "O que é uma ilha de calor urbana?",
+    "correta": "Área da cidade mais quente que o entorno por excesso de superfícies que absorvem calor e falta de vegetação",
+    "erradas": [
+     "Um parque arborizado no centro da cidade",
+     "Uma massa de ar frio sobre o bairro",
+     "Uma ilha costeira de clima tropical"
+    ],
+    "explicacao": "Arborização e materiais mais claros ajudam a reduzir o efeito."
+   },
+   {
+    "id": "q21",
+    "tema": "calor",
+    "enunciado": "O material particulado fino (MP2,5) preocupa porque:",
+    "correta": "Penetra profundamente no sistema respiratório",
+    "erradas": [
+     "É sempre visível e fácil de evitar",
+     "Só afeta plantas",
+     "Desaparece assim que sai da chaminé"
+    ],
+    "explicacao": "Quanto menor a partícula, mais fundo ela alcança."
+   },
+   {
+    "id": "q22",
+    "tema": "mobilidade",
+    "enunciado": "Por que o transporte coletivo faz parte do direito à cidade?",
+    "correta": "Porque condiciona o acesso a escola, trabalho e saúde",
+    "erradas": [
+     "Porque interessa apenas a quem não sabe dirigir",
+     "Porque substitui o saneamento básico",
+     "Porque só importa em cidades turísticas"
+    ],
+    "explicacao": "Sem acesso físico, outros direitos ficam distantes."
+   },
+   {
+    "id": "q23",
+    "tema": "infra",
+    "enunciado": "Diante de um problema recorrente na rua, qual ação fortalece o controle social?",
+    "correta": "Registrar evidências e cobrar coletivamente nos canais e conselhos públicos",
+    "erradas": [
+     "Aguardar em silêncio até alguém perceber",
+     "Resolver descartando entulho no buraco",
+     "Culpar individualmente cada vizinho"
+    ],
+    "explicacao": "Dados e organização aumentam o poder de cobrança."
+   },
+   {
+    "id": "q24",
+    "tema": "participacao",
+    "enunciado": "Para que serve a audiência pública em um processo ambiental?",
+    "correta": "Informar a população e receber suas contribuições antes da decisão",
+    "erradas": [
+     "Apenas comunicar uma obra já concluída",
+     "Substituir os estudos técnicos",
+     "Restringir o debate à empresa interessada"
+    ],
+    "explicacao": "É um espaço de participação que as comunidades têm direito de ocupar."
+   },
+   {
+    "id": "q25",
+    "tema": "participacao",
+    "enunciado": "Qual atitude respeita o conhecimento da comunidade em um diagnóstico socioambiental?",
+    "correta": "Construir o mapeamento junto com os moradores",
+    "erradas": [
+     "Coletar amostras e nunca devolver os resultados",
+     "Decidir as prioridades apenas no escritório",
+     "Ouvir somente quem tem formação técnica"
+    ],
+    "explicacao": "Quem vive o território conhece padrões que a visita pontual não vê."
+   }
+  ]
+ }

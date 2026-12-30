@@ -1,15 +1,19 @@
 {
-  "name": "vite-react-starter",
+  "name": "territorios-em-disputa",
   "private": true,
-  "version": "0.0.0",
+  "version": "1.0.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
     "lint": "oxlint",
+    "simular": "node scripts/simular.mjs",
     "preview": "vite preview"
   },
   "dependencies": {
+    "j": "^1.0.0",
+    "jspdf": "^4.2.1",
+    "jspdf-autotable": "^5.0.9",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },
